@@ -9,6 +9,7 @@ from urllib.parse import urljoin
 import dash
 import dash_bootstrap_components as dbc
 import plotly
+import plotly.express as px
 import requests
 from dash import dcc, html, no_update
 from dash.dependencies import Input, Output, State
@@ -16,6 +17,7 @@ from flask import request
 from sqlalchemy import text
 
 from components.classes_accordion import render_classes_accordion
+from components.trends import trends_card, trends_df
 from components.upload_component import upload_component
 from utils import utils
 
@@ -196,9 +198,7 @@ app.layout = dbc.Container(
             ],
             align="start",
         ),
-        # -------------------------------------------------------------
-        # NUEVA ZONA INFERIOR: Acordeón + Contexto (Consideraciones y Enlaces)
-        # -------------------------------------------------------------
+        dbc.Row(dbc.Col(trends_card, width=12), className="mx-2"),
         dbc.Row(
             dbc.Col(render_classes_accordion(spiders_classes), width=12),
             className="mx-2",
@@ -521,6 +521,66 @@ def download_infographic(n_clicks, pred_name):
             path_file = infographics_path / file_name
             return dcc.send_file(path_file)
     return no_update
+
+
+@app.callback(Output("trends-graph", "figure"), Input("trends-dropdown", "value"))
+def update_trends_graph(selected_names):
+    # Validar si el usuario borra todas las selecciones
+    if not selected_names or trends_df.empty:
+        fig = px.line(title="Selecciona al menos un término para visualizar")
+        fig.update_layout(
+            xaxis={"visible": False},
+            yaxis={"visible": False},
+            plot_bgcolor="white",
+            annotations=[
+                {
+                    "text": "Sin términos seleccionados",
+                    "xref": "paper",
+                    "yref": "paper",
+                    "showarrow": False,
+                    "font": {"size": 16, "color": "gray"},
+                }
+            ],
+        )
+        return fig
+
+    # Filtrar DataFrame según lo elegido en el Dropdown
+    filtered_df = trends_df[trends_df["nombre"].isin(selected_names)]
+
+    fig = px.line(
+        filtered_df,
+        x="date",
+        y="volumen de búsqueda",
+        color="nombre",
+        markers=True,
+        labels={
+            "date": "Fecha",
+            "volumen de búsqueda": "Volumen Relativo",
+            "nombre": "Término",
+        },
+    )
+
+    # Mejores prácticas de visualización (UI limpia)
+    fig.update_layout(
+        plot_bgcolor="white",
+        paper_bgcolor="white",
+        margin=dict(l=20, r=20, t=30, b=20),
+        hovermode="x unified",  # Muestra una sola tarjeta flotante con todos los valores para la misma fecha
+        legend=dict(
+            orientation="h",  # Leyenda horizontal
+            yanchor="bottom",
+            y=1.02,
+            xanchor="right",
+            x=1,
+            title_text="",
+        ),
+    )
+
+    # Cuadrícula sutil y rangos fijos de eje (0-100 en base al índice de Google)
+    fig.update_xaxes(showgrid=True, gridwidth=1, gridcolor="#f4f4f4")
+    fig.update_yaxes(showgrid=True, gridwidth=1, gridcolor="#f4f4f4", range=[-2, 105])
+
+    return fig
 
 
 if __name__ == "__main__":
