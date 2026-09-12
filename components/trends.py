@@ -6,7 +6,7 @@ from dash import dcc, html
 # CARGA DE DATOS Y COMPONENTE DE TENDENCIAS
 # -------------------------------------------------------------
 try:
-    trends_df = pd.read_csv("data/trends_df_tall_100926.csv")
+    trends_df = pd.read_csv("data/trends_110926.csv")
     # Agrupar por nombre y sumar el volumen. Si suma 0, se deshabilita.
     volumen_total = trends_df.groupby("nombre")["volumen de búsqueda"].sum()
     nombres_sin_busquedas = volumen_total[volumen_total == 0].index.tolist()

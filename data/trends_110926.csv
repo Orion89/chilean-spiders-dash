@@ -1,0 +1,2521 @@
+date,nombre,volumen de búsqueda
+2024-09-08,araña de rincón,42.0
+2024-09-15,araña de rincón,53.0
+2024-09-22,araña de rincón,42.0
+2024-09-29,araña de rincón,32.0
+2024-10-06,araña de rincón,37.0
+2024-10-13,araña de rincón,57.0
+2024-10-20,araña de rincón,57.0
+2024-10-27,araña de rincón,90.0
+2024-11-03,araña de rincón,75.0
+2024-11-10,araña de rincón,73.0
+2024-11-17,araña de rincón,76.0
+2024-11-24,araña de rincón,76.0
+2024-12-01,araña de rincón,61.0
+2024-12-08,araña de rincón,61.0
+2024-12-15,araña de rincón,82.0
+2024-12-22,araña de rincón,113.0
+2024-12-29,araña de rincón,101.0
+2025-01-05,araña de rincón,101.0
+2025-01-12,araña de rincón,97.0
+2025-01-19,araña de rincón,113.0
+2025-01-26,araña de rincón,123.0
+2025-02-02,araña de rincón,114.0
+2025-02-09,araña de rincón,121.0
+2025-02-16,araña de rincón,84.0
+2025-02-23,araña de rincón,79.0
+2025-03-02,araña de rincón,68.0
+2025-03-09,araña de rincón,64.0
+2025-03-16,araña de rincón,59.0
+2025-03-23,araña de rincón,47.0
+2025-03-30,araña de rincón,47.0
+2025-04-06,araña de rincón,41.0
+2025-04-13,araña de rincón,39.0
+2025-04-20,araña de rincón,38.0
+2025-04-27,araña de rincón,47.0
+2025-05-04,araña de rincón,33.0
+2025-05-11,araña de rincón,35.0
+2025-05-18,araña de rincón,35.0
+2025-05-25,araña de rincón,26.0
+2025-06-01,araña de rincón,27.0
+2025-06-08,araña de rincón,19.0
+2025-06-15,araña de rincón,20.0
+2025-06-22,araña de rincón,34.0
+2025-06-29,araña de rincón,29.0
+2025-07-06,araña de rincón,31.0
+2025-07-13,araña de rincón,19.0
+2025-07-20,araña de rincón,37.0
+2025-07-27,araña de rincón,22.0
+2025-08-03,araña de rincón,24.0
+2025-08-10,araña de rincón,35.0
+2025-08-17,araña de rincón,27.0
+2025-08-24,araña de rincón,26.0
+2025-08-31,araña de rincón,26.0
+2025-09-07,araña de rincón,40.0
+2025-09-14,araña de rincón,54.0
+2025-09-21,araña de rincón,48.0
+2025-09-28,araña de rincón,49.0
+2025-10-05,araña de rincón,43.0
+2025-10-12,araña de rincón,60.0
+2025-10-19,araña de rincón,68.0
+2025-10-26,araña de rincón,65.0
+2025-11-02,araña de rincón,53.0
+2025-11-09,araña de rincón,68.0
+2025-11-16,araña de rincón,80.0
+2025-11-23,araña de rincón,63.0
+2025-11-30,araña de rincón,79.0
+2025-12-07,araña de rincón,77.0
+2025-12-14,araña de rincón,77.0
+2025-12-21,araña de rincón,91.0
+2025-12-28,araña de rincón,97.0
+2026-01-04,araña de rincón,108.0
+2026-01-11,araña de rincón,99.0
+2026-01-18,araña de rincón,103.0
+2026-01-25,araña de rincón,90.0
+2026-02-01,araña de rincón,89.0
+2026-02-08,araña de rincón,101.0
+2026-02-15,araña de rincón,88.0
+2026-02-22,araña de rincón,73.0
+2026-03-01,araña de rincón,80.0
+2026-03-08,araña de rincón,66.0
+2026-03-15,araña de rincón,49.0
+2026-03-22,araña de rincón,107.0
+2026-03-29,araña de rincón,61.0
+2026-04-05,araña de rincón,46.0
+2026-04-12,araña de rincón,54.0
+2026-04-19,araña de rincón,41.0
+2026-04-26,araña de rincón,41.0
+2026-05-03,araña de rincón,40.0
+2026-05-10,araña de rincón,37.0
+2026-05-17,araña de rincón,40.0
+2026-05-24,araña de rincón,32.0
+2026-05-31,araña de rincón,22.0
+2026-06-07,araña de rincón,28.0
+2026-06-14,araña de rincón,17.0
+2026-06-21,araña de rincón,17.0
+2026-06-28,araña de rincón,20.0
+2026-07-05,araña de rincón,31.0
+2026-07-12,araña de rincón,28.0
+2026-07-19,araña de rincón,23.0
+2026-07-26,araña de rincón,29.0
+2026-08-02,araña de rincón,18.0
+2026-08-09,araña de rincón,22.0
+2026-08-16,araña de rincón,28.0
+2026-08-23,araña de rincón,25.0
+2026-08-30,araña de rincón,31.0
+2026-09-06,araña de rincón,30.0
+2024-09-08,Loxosceles laeta,0.0
+2024-09-15,Loxosceles laeta,0.0
+2024-09-22,Loxosceles laeta,0.0
+2024-09-29,Loxosceles laeta,0.0
+2024-10-06,Loxosceles laeta,0.0
+2024-10-13,Loxosceles laeta,0.0
+2024-10-20,Loxosceles laeta,0.0
+2024-10-27,Loxosceles laeta,0.0
+2024-11-03,Loxosceles laeta,0.0
+2024-11-10,Loxosceles laeta,0.0
+2024-11-17,Loxosceles laeta,0.0
+2024-11-24,Loxosceles laeta,0.0
+2024-12-01,Loxosceles laeta,0.0
+2024-12-08,Loxosceles laeta,0.0
+2024-12-15,Loxosceles laeta,0.0
+2024-12-22,Loxosceles laeta,0.0
+2024-12-29,Loxosceles laeta,0.0
+2025-01-05,Loxosceles laeta,0.0
+2025-01-12,Loxosceles laeta,0.0
+2025-01-19,Loxosceles laeta,0.0
+2025-01-26,Loxosceles laeta,0.0
+2025-02-02,Loxosceles laeta,0.0
+2025-02-09,Loxosceles laeta,0.0
+2025-02-16,Loxosceles laeta,0.0
+2025-02-23,Loxosceles laeta,0.0
+2025-03-02,Loxosceles laeta,0.0
+2025-03-09,Loxosceles laeta,0.0
+2025-03-16,Loxosceles laeta,0.0
+2025-03-23,Loxosceles laeta,0.0
+2025-03-30,Loxosceles laeta,0.0
+2025-04-06,Loxosceles laeta,0.0
+2025-04-13,Loxosceles laeta,0.0
+2025-04-20,Loxosceles laeta,0.0
+2025-04-27,Loxosceles laeta,0.0
+2025-05-04,Loxosceles laeta,0.0
+2025-05-11,Loxosceles laeta,0.0
+2025-05-18,Loxosceles laeta,0.0
+2025-05-25,Loxosceles laeta,0.0
+2025-06-01,Loxosceles laeta,0.0
+2025-06-08,Loxosceles laeta,0.0
+2025-06-15,Loxosceles laeta,0.0
+2025-06-22,Loxosceles laeta,0.0
+2025-06-29,Loxosceles laeta,0.0
+2025-07-06,Loxosceles laeta,0.0
+2025-07-13,Loxosceles laeta,0.0
+2025-07-20,Loxosceles laeta,0.0
+2025-07-27,Loxosceles laeta,0.0
+2025-08-03,Loxosceles laeta,0.0
+2025-08-10,Loxosceles laeta,0.0
+2025-08-17,Loxosceles laeta,0.0
+2025-08-24,Loxosceles laeta,0.0
+2025-08-31,Loxosceles laeta,0.0
+2025-09-07,Loxosceles laeta,0.0
+2025-09-14,Loxosceles laeta,0.0
+2025-09-21,Loxosceles laeta,0.0
+2025-09-28,Loxosceles laeta,0.0
+2025-10-05,Loxosceles laeta,0.0
+2025-10-12,Loxosceles laeta,0.0
+2025-10-19,Loxosceles laeta,0.0
+2025-10-26,Loxosceles laeta,0.0
+2025-11-02,Loxosceles laeta,0.0
+2025-11-09,Loxosceles laeta,0.0
+2025-11-16,Loxosceles laeta,0.0
+2025-11-23,Loxosceles laeta,0.0
+2025-11-30,Loxosceles laeta,0.0
+2025-12-07,Loxosceles laeta,0.0
+2025-12-14,Loxosceles laeta,0.0
+2025-12-21,Loxosceles laeta,0.0
+2025-12-28,Loxosceles laeta,0.0
+2026-01-04,Loxosceles laeta,0.0
+2026-01-11,Loxosceles laeta,0.0
+2026-01-18,Loxosceles laeta,0.0
+2026-01-25,Loxosceles laeta,0.0
+2026-02-01,Loxosceles laeta,0.0
+2026-02-08,Loxosceles laeta,0.0
+2026-02-15,Loxosceles laeta,0.0
+2026-02-22,Loxosceles laeta,0.0
+2026-03-01,Loxosceles laeta,0.0
+2026-03-08,Loxosceles laeta,5.0
+2026-03-15,Loxosceles laeta,0.0
+2026-03-22,Loxosceles laeta,0.0
+2026-03-29,Loxosceles laeta,0.0
+2026-04-05,Loxosceles laeta,0.0
+2026-04-12,Loxosceles laeta,0.0
+2026-04-19,Loxosceles laeta,0.0
+2026-04-26,Loxosceles laeta,0.0
+2026-05-03,Loxosceles laeta,0.0
+2026-05-10,Loxosceles laeta,0.0
+2026-05-17,Loxosceles laeta,0.0
+2026-05-24,Loxosceles laeta,0.0
+2026-05-31,Loxosceles laeta,0.0
+2026-06-07,Loxosceles laeta,0.0
+2026-06-14,Loxosceles laeta,0.0
+2026-06-21,Loxosceles laeta,0.0
+2026-06-28,Loxosceles laeta,0.0
+2026-07-05,Loxosceles laeta,0.0
+2026-07-12,Loxosceles laeta,0.0
+2026-07-19,Loxosceles laeta,0.0
+2026-07-26,Loxosceles laeta,0.0
+2026-08-02,Loxosceles laeta,0.0
+2026-08-09,Loxosceles laeta,0.0
+2026-08-16,Loxosceles laeta,0.0
+2026-08-23,Loxosceles laeta,0.0
+2026-08-30,Loxosceles laeta,0.0
+2026-09-06,Loxosceles laeta,1.0
+2024-09-08,araña lobo,0.0
+2024-09-15,araña lobo,6.0
+2024-09-22,araña lobo,6.0
+2024-09-29,araña lobo,0.0
+2024-10-06,araña lobo,0.0
+2024-10-13,araña lobo,6.0
+2024-10-20,araña lobo,5.0
+2024-10-27,araña lobo,8.0
+2024-11-03,araña lobo,7.0
+2024-11-10,araña lobo,11.0
+2024-11-17,araña lobo,6.0
+2024-11-24,araña lobo,0.0
+2024-12-01,araña lobo,0.0
+2024-12-08,araña lobo,0.0
+2024-12-15,araña lobo,10.0
+2024-12-22,araña lobo,0.0
+2024-12-29,araña lobo,10.0
+2025-01-05,araña lobo,8.0
+2025-01-12,araña lobo,10.0
+2025-01-19,araña lobo,11.0
+2025-01-26,araña lobo,0.0
+2025-02-02,araña lobo,0.0
+2025-02-09,araña lobo,0.0
+2025-02-16,araña lobo,0.0
+2025-02-23,araña lobo,11.0
+2025-03-02,araña lobo,0.0
+2025-03-09,araña lobo,0.0
+2025-03-16,araña lobo,6.0
+2025-03-23,araña lobo,0.0
+2025-03-30,araña lobo,0.0
+2025-04-06,araña lobo,0.0
+2025-04-13,araña lobo,0.0
+2025-04-20,araña lobo,0.0
+2025-04-27,araña lobo,0.0
+2025-05-04,araña lobo,0.0
+2025-05-11,araña lobo,6.0
+2025-05-18,araña lobo,0.0
+2025-05-25,araña lobo,0.0
+2025-06-01,araña lobo,0.0
+2025-06-08,araña lobo,0.0
+2025-06-15,araña lobo,0.0
+2025-06-22,araña lobo,0.0
+2025-06-29,araña lobo,0.0
+2025-07-06,araña lobo,0.0
+2025-07-13,araña lobo,0.0
+2025-07-20,araña lobo,0.0
+2025-07-27,araña lobo,7.0
+2025-08-03,araña lobo,0.0
+2025-08-10,araña lobo,0.0
+2025-08-17,araña lobo,0.0
+2025-08-24,araña lobo,0.0
+2025-08-31,araña lobo,0.0
+2025-09-07,araña lobo,0.0
+2025-09-14,araña lobo,10.0
+2025-09-21,araña lobo,8.0
+2025-09-28,araña lobo,0.0
+2025-10-05,araña lobo,0.0
+2025-10-12,araña lobo,7.0
+2025-10-19,araña lobo,10.0
+2025-10-26,araña lobo,6.0
+2025-11-02,araña lobo,0.0
+2025-11-09,araña lobo,9.0
+2025-11-16,araña lobo,11.0
+2025-11-23,araña lobo,9.0
+2025-11-30,araña lobo,9.0
+2025-12-07,araña lobo,12.0
+2025-12-14,araña lobo,8.0
+2025-12-21,araña lobo,6.0
+2025-12-28,araña lobo,8.0
+2026-01-04,araña lobo,9.0
+2026-01-11,araña lobo,9.0
+2026-01-18,araña lobo,12.0
+2026-01-25,araña lobo,11.0
+2026-02-01,araña lobo,12.0
+2026-02-08,araña lobo,12.0
+2026-02-15,araña lobo,9.0
+2026-02-22,araña lobo,10.0
+2026-03-01,araña lobo,10.0
+2026-03-08,araña lobo,6.0
+2026-03-15,araña lobo,0.0
+2026-03-22,araña lobo,8.0
+2026-03-29,araña lobo,7.0
+2026-04-05,araña lobo,9.0
+2026-04-12,araña lobo,6.0
+2026-04-19,araña lobo,5.0
+2026-04-26,araña lobo,7.0
+2026-05-03,araña lobo,5.0
+2026-05-10,araña lobo,0.0
+2026-05-17,araña lobo,0.0
+2026-05-24,araña lobo,0.0
+2026-05-31,araña lobo,0.0
+2026-06-07,araña lobo,7.0
+2026-06-14,araña lobo,6.0
+2026-06-21,araña lobo,0.0
+2026-06-28,araña lobo,0.0
+2026-07-05,araña lobo,0.0
+2026-07-12,araña lobo,0.0
+2026-07-19,araña lobo,0.0
+2026-07-26,araña lobo,0.0
+2026-08-02,araña lobo,0.0
+2026-08-09,araña lobo,0.0
+2026-08-16,araña lobo,7.0
+2026-08-23,araña lobo,1.0
+2026-08-30,araña lobo,4.0
+2026-09-06,araña lobo,4.0
+2024-09-08,araña tigre,15.0
+2024-09-15,araña tigre,21.0
+2024-09-22,araña tigre,12.0
+2024-09-29,araña tigre,14.0
+2024-10-06,araña tigre,18.0
+2024-10-13,araña tigre,15.0
+2024-10-20,araña tigre,19.0
+2024-10-27,araña tigre,25.0
+2024-11-03,araña tigre,23.0
+2024-11-10,araña tigre,23.0
+2024-11-17,araña tigre,21.0
+2024-11-24,araña tigre,13.0
+2024-12-01,araña tigre,14.0
+2024-12-08,araña tigre,19.0
+2024-12-15,araña tigre,26.0
+2024-12-22,araña tigre,33.0
+2024-12-29,araña tigre,26.0
+2025-01-05,araña tigre,36.0
+2025-01-12,araña tigre,29.0
+2025-01-19,araña tigre,30.0
+2025-01-26,araña tigre,29.0
+2025-02-02,araña tigre,33.0
+2025-02-09,araña tigre,29.0
+2025-02-16,araña tigre,31.0
+2025-02-23,araña tigre,22.0
+2025-03-02,araña tigre,15.0
+2025-03-09,araña tigre,20.0
+2025-03-16,araña tigre,18.0
+2025-03-23,araña tigre,16.0
+2025-03-30,araña tigre,11.0
+2025-04-06,araña tigre,8.0
+2025-04-13,araña tigre,14.0
+2025-04-20,araña tigre,10.0
+2025-04-27,araña tigre,11.0
+2025-05-04,araña tigre,13.0
+2025-05-11,araña tigre,9.0
+2025-05-18,araña tigre,13.0
+2025-05-25,araña tigre,10.0
+2025-06-01,araña tigre,8.0
+2025-06-08,araña tigre,8.0
+2025-06-15,araña tigre,0.0
+2025-06-22,araña tigre,7.0
+2025-06-29,araña tigre,9.0
+2025-07-06,araña tigre,8.0
+2025-07-13,araña tigre,9.0
+2025-07-20,araña tigre,0.0
+2025-07-27,araña tigre,7.0
+2025-08-03,araña tigre,6.0
+2025-08-10,araña tigre,0.0
+2025-08-17,araña tigre,5.0
+2025-08-24,araña tigre,8.0
+2025-08-31,araña tigre,7.0
+2025-09-07,araña tigre,11.0
+2025-09-14,araña tigre,16.0
+2025-09-21,araña tigre,13.0
+2025-09-28,araña tigre,13.0
+2025-10-05,araña tigre,14.0
+2025-10-12,araña tigre,16.0
+2025-10-19,araña tigre,19.0
+2025-10-26,araña tigre,19.0
+2025-11-02,araña tigre,19.0
+2025-11-09,araña tigre,21.0
+2025-11-16,araña tigre,31.0
+2025-11-23,araña tigre,30.0
+2025-11-30,araña tigre,23.0
+2025-12-07,araña tigre,28.0
+2025-12-14,araña tigre,26.0
+2025-12-21,araña tigre,31.0
+2025-12-28,araña tigre,34.0
+2026-01-04,araña tigre,34.0
+2026-01-11,araña tigre,34.0
+2026-01-18,araña tigre,34.0
+2026-01-25,araña tigre,25.0
+2026-02-01,araña tigre,27.0
+2026-02-08,araña tigre,22.0
+2026-02-15,araña tigre,29.0
+2026-02-22,araña tigre,21.0
+2026-03-01,araña tigre,18.0
+2026-03-08,araña tigre,23.0
+2026-03-15,araña tigre,14.0
+2026-03-22,araña tigre,16.0
+2026-03-29,araña tigre,14.0
+2026-04-05,araña tigre,12.0
+2026-04-12,araña tigre,15.0
+2026-04-19,araña tigre,10.0
+2026-04-26,araña tigre,10.0
+2026-05-03,araña tigre,9.0
+2026-05-10,araña tigre,13.0
+2026-05-17,araña tigre,9.0
+2026-05-24,araña tigre,7.0
+2026-05-31,araña tigre,8.0
+2026-06-07,araña tigre,8.0
+2026-06-14,araña tigre,0.0
+2026-06-21,araña tigre,5.0
+2026-06-28,araña tigre,0.0
+2026-07-05,araña tigre,7.0
+2026-07-12,araña tigre,0.0
+2026-07-19,araña tigre,0.0
+2026-07-26,araña tigre,8.0
+2026-08-02,araña tigre,5.0
+2026-08-09,araña tigre,7.0
+2026-08-16,araña tigre,11.0
+2026-08-23,araña tigre,2.0
+2026-08-30,araña tigre,9.0
+2026-09-06,araña tigre,9.0
+2024-09-08,araña fantasma,0.0
+2024-09-15,araña fantasma,0.0
+2024-09-22,araña fantasma,0.0
+2024-09-29,araña fantasma,0.0
+2024-10-06,araña fantasma,0.0
+2024-10-13,araña fantasma,0.0
+2024-10-20,araña fantasma,0.0
+2024-10-27,araña fantasma,0.0
+2024-11-03,araña fantasma,0.0
+2024-11-10,araña fantasma,0.0
+2024-11-17,araña fantasma,0.0
+2024-11-24,araña fantasma,0.0
+2024-12-01,araña fantasma,0.0
+2024-12-08,araña fantasma,0.0
+2024-12-15,araña fantasma,0.0
+2024-12-22,araña fantasma,0.0
+2024-12-29,araña fantasma,0.0
+2025-01-05,araña fantasma,0.0
+2025-01-12,araña fantasma,0.0
+2025-01-19,araña fantasma,0.0
+2025-01-26,araña fantasma,0.0
+2025-02-02,araña fantasma,0.0
+2025-02-09,araña fantasma,0.0
+2025-02-16,araña fantasma,0.0
+2025-02-23,araña fantasma,0.0
+2025-03-02,araña fantasma,0.0
+2025-03-09,araña fantasma,0.0
+2025-03-16,araña fantasma,0.0
+2025-03-23,araña fantasma,7.0
+2025-03-30,araña fantasma,0.0
+2025-04-06,araña fantasma,0.0
+2025-04-13,araña fantasma,0.0
+2025-04-20,araña fantasma,0.0
+2025-04-27,araña fantasma,0.0
+2025-05-04,araña fantasma,0.0
+2025-05-11,araña fantasma,0.0
+2025-05-18,araña fantasma,0.0
+2025-05-25,araña fantasma,0.0
+2025-06-01,araña fantasma,0.0
+2025-06-08,araña fantasma,0.0
+2025-06-15,araña fantasma,0.0
+2025-06-22,araña fantasma,0.0
+2025-06-29,araña fantasma,0.0
+2025-07-06,araña fantasma,0.0
+2025-07-13,araña fantasma,0.0
+2025-07-20,araña fantasma,0.0
+2025-07-27,araña fantasma,0.0
+2025-08-03,araña fantasma,0.0
+2025-08-10,araña fantasma,0.0
+2025-08-17,araña fantasma,0.0
+2025-08-24,araña fantasma,0.0
+2025-08-31,araña fantasma,0.0
+2025-09-07,araña fantasma,0.0
+2025-09-14,araña fantasma,0.0
+2025-09-21,araña fantasma,0.0
+2025-09-28,araña fantasma,0.0
+2025-10-05,araña fantasma,0.0
+2025-10-12,araña fantasma,0.0
+2025-10-19,araña fantasma,0.0
+2025-10-26,araña fantasma,0.0
+2025-11-02,araña fantasma,0.0
+2025-11-09,araña fantasma,0.0
+2025-11-16,araña fantasma,0.0
+2025-11-23,araña fantasma,0.0
+2025-11-30,araña fantasma,0.0
+2025-12-07,araña fantasma,0.0
+2025-12-14,araña fantasma,0.0
+2025-12-21,araña fantasma,0.0
+2025-12-28,araña fantasma,0.0
+2026-01-04,araña fantasma,0.0
+2026-01-11,araña fantasma,0.0
+2026-01-18,araña fantasma,0.0
+2026-01-25,araña fantasma,0.0
+2026-02-01,araña fantasma,0.0
+2026-02-08,araña fantasma,0.0
+2026-02-15,araña fantasma,0.0
+2026-02-22,araña fantasma,0.0
+2026-03-01,araña fantasma,0.0
+2026-03-08,araña fantasma,0.0
+2026-03-15,araña fantasma,0.0
+2026-03-22,araña fantasma,0.0
+2026-03-29,araña fantasma,0.0
+2026-04-05,araña fantasma,0.0
+2026-04-12,araña fantasma,0.0
+2026-04-19,araña fantasma,0.0
+2026-04-26,araña fantasma,0.0
+2026-05-03,araña fantasma,0.0
+2026-05-10,araña fantasma,0.0
+2026-05-17,araña fantasma,0.0
+2026-05-24,araña fantasma,0.0
+2026-05-31,araña fantasma,0.0
+2026-06-07,araña fantasma,0.0
+2026-06-14,araña fantasma,0.0
+2026-06-21,araña fantasma,0.0
+2026-06-28,araña fantasma,0.0
+2026-07-05,araña fantasma,0.0
+2026-07-12,araña fantasma,0.0
+2026-07-19,araña fantasma,0.0
+2026-07-26,araña fantasma,0.0
+2026-08-02,araña fantasma,0.0
+2026-08-09,araña fantasma,0.0
+2026-08-16,araña fantasma,0.0
+2026-08-23,araña fantasma,0.0
+2026-08-30,araña fantasma,0.0
+2026-09-06,araña fantasma,0.0
+2024-09-08,araña saltarina,0.0
+2024-09-15,araña saltarina,0.0
+2024-09-22,araña saltarina,0.0
+2024-09-29,araña saltarina,0.0
+2024-10-06,araña saltarina,0.0
+2024-10-13,araña saltarina,0.0
+2024-10-20,araña saltarina,0.0
+2024-10-27,araña saltarina,0.0
+2024-11-03,araña saltarina,0.0
+2024-11-10,araña saltarina,0.0
+2024-11-17,araña saltarina,0.0
+2024-11-24,araña saltarina,0.0
+2024-12-01,araña saltarina,5.0
+2024-12-08,araña saltarina,0.0
+2024-12-15,araña saltarina,6.0
+2024-12-22,araña saltarina,0.0
+2024-12-29,araña saltarina,0.0
+2025-01-05,araña saltarina,0.0
+2025-01-12,araña saltarina,0.0
+2025-01-19,araña saltarina,0.0
+2025-01-26,araña saltarina,0.0
+2025-02-02,araña saltarina,8.0
+2025-02-09,araña saltarina,0.0
+2025-02-16,araña saltarina,0.0
+2025-02-23,araña saltarina,0.0
+2025-03-02,araña saltarina,0.0
+2025-03-09,araña saltarina,0.0
+2025-03-16,araña saltarina,0.0
+2025-03-23,araña saltarina,7.0
+2025-03-30,araña saltarina,0.0
+2025-04-06,araña saltarina,0.0
+2025-04-13,araña saltarina,0.0
+2025-04-20,araña saltarina,0.0
+2025-04-27,araña saltarina,0.0
+2025-05-04,araña saltarina,0.0
+2025-05-11,araña saltarina,0.0
+2025-05-18,araña saltarina,0.0
+2025-05-25,araña saltarina,0.0
+2025-06-01,araña saltarina,0.0
+2025-06-08,araña saltarina,0.0
+2025-06-15,araña saltarina,0.0
+2025-06-22,araña saltarina,0.0
+2025-06-29,araña saltarina,0.0
+2025-07-06,araña saltarina,0.0
+2025-07-13,araña saltarina,0.0
+2025-07-20,araña saltarina,0.0
+2025-07-27,araña saltarina,0.0
+2025-08-03,araña saltarina,0.0
+2025-08-10,araña saltarina,0.0
+2025-08-17,araña saltarina,0.0
+2025-08-24,araña saltarina,0.0
+2025-08-31,araña saltarina,0.0
+2025-09-07,araña saltarina,0.0
+2025-09-14,araña saltarina,0.0
+2025-09-21,araña saltarina,0.0
+2025-09-28,araña saltarina,6.0
+2025-10-05,araña saltarina,0.0
+2025-10-12,araña saltarina,6.0
+2025-10-19,araña saltarina,0.0
+2025-10-26,araña saltarina,6.0
+2025-11-02,araña saltarina,9.0
+2025-11-09,araña saltarina,0.0
+2025-11-16,araña saltarina,0.0
+2025-11-23,araña saltarina,6.0
+2025-11-30,araña saltarina,8.0
+2025-12-07,araña saltarina,12.0
+2025-12-14,araña saltarina,0.0
+2025-12-21,araña saltarina,11.0
+2025-12-28,araña saltarina,9.0
+2026-01-04,araña saltarina,0.0
+2026-01-11,araña saltarina,8.0
+2026-01-18,araña saltarina,8.0
+2026-01-25,araña saltarina,9.0
+2026-02-01,araña saltarina,11.0
+2026-02-08,araña saltarina,10.0
+2026-02-15,araña saltarina,12.0
+2026-02-22,araña saltarina,0.0
+2026-03-01,araña saltarina,0.0
+2026-03-08,araña saltarina,6.0
+2026-03-15,araña saltarina,6.0
+2026-03-22,araña saltarina,0.0
+2026-03-29,araña saltarina,5.0
+2026-04-05,araña saltarina,5.0
+2026-04-12,araña saltarina,0.0
+2026-04-19,araña saltarina,0.0
+2026-04-26,araña saltarina,0.0
+2026-05-03,araña saltarina,5.0
+2026-05-10,araña saltarina,0.0
+2026-05-17,araña saltarina,5.0
+2026-05-24,araña saltarina,0.0
+2026-05-31,araña saltarina,5.0
+2026-06-07,araña saltarina,0.0
+2026-06-14,araña saltarina,0.0
+2026-06-21,araña saltarina,0.0
+2026-06-28,araña saltarina,0.0
+2026-07-05,araña saltarina,0.0
+2026-07-12,araña saltarina,0.0
+2026-07-19,araña saltarina,0.0
+2026-07-26,araña saltarina,0.0
+2026-08-02,araña saltarina,0.0
+2026-08-09,araña saltarina,0.0
+2026-08-16,araña saltarina,0.0
+2026-08-23,araña saltarina,1.0
+2026-08-30,araña saltarina,3.0
+2026-09-06,araña saltarina,4.0
+2024-09-08,araña sicario,0.0
+2024-09-15,araña sicario,0.0
+2024-09-22,araña sicario,0.0
+2024-09-29,araña sicario,0.0
+2024-10-06,araña sicario,0.0
+2024-10-13,araña sicario,0.0
+2024-10-20,araña sicario,0.0
+2024-10-27,araña sicario,0.0
+2024-11-03,araña sicario,0.0
+2024-11-10,araña sicario,0.0
+2024-11-17,araña sicario,0.0
+2024-11-24,araña sicario,0.0
+2024-12-01,araña sicario,0.0
+2024-12-08,araña sicario,0.0
+2024-12-15,araña sicario,0.0
+2024-12-22,araña sicario,0.0
+2024-12-29,araña sicario,0.0
+2025-01-05,araña sicario,0.0
+2025-01-12,araña sicario,0.0
+2025-01-19,araña sicario,0.0
+2025-01-26,araña sicario,0.0
+2025-02-02,araña sicario,0.0
+2025-02-09,araña sicario,0.0
+2025-02-16,araña sicario,0.0
+2025-02-23,araña sicario,0.0
+2025-03-02,araña sicario,0.0
+2025-03-09,araña sicario,0.0
+2025-03-16,araña sicario,0.0
+2025-03-23,araña sicario,0.0
+2025-03-30,araña sicario,0.0
+2025-04-06,araña sicario,0.0
+2025-04-13,araña sicario,0.0
+2025-04-20,araña sicario,0.0
+2025-04-27,araña sicario,0.0
+2025-05-04,araña sicario,0.0
+2025-05-11,araña sicario,0.0
+2025-05-18,araña sicario,0.0
+2025-05-25,araña sicario,0.0
+2025-06-01,araña sicario,0.0
+2025-06-08,araña sicario,0.0
+2025-06-15,araña sicario,0.0
+2025-06-22,araña sicario,0.0
+2025-06-29,araña sicario,0.0
+2025-07-06,araña sicario,0.0
+2025-07-13,araña sicario,0.0
+2025-07-20,araña sicario,0.0
+2025-07-27,araña sicario,0.0
+2025-08-03,araña sicario,0.0
+2025-08-10,araña sicario,0.0
+2025-08-17,araña sicario,0.0
+2025-08-24,araña sicario,0.0
+2025-08-31,araña sicario,0.0
+2025-09-07,araña sicario,0.0
+2025-09-14,araña sicario,0.0
+2025-09-21,araña sicario,0.0
+2025-09-28,araña sicario,0.0
+2025-10-05,araña sicario,0.0
+2025-10-12,araña sicario,0.0
+2025-10-19,araña sicario,0.0
+2025-10-26,araña sicario,0.0
+2025-11-02,araña sicario,0.0
+2025-11-09,araña sicario,0.0
+2025-11-16,araña sicario,7.0
+2025-11-23,araña sicario,0.0
+2025-11-30,araña sicario,0.0
+2025-12-07,araña sicario,0.0
+2025-12-14,araña sicario,0.0
+2025-12-21,araña sicario,0.0
+2025-12-28,araña sicario,7.0
+2026-01-04,araña sicario,0.0
+2026-01-11,araña sicario,0.0
+2026-01-18,araña sicario,0.0
+2026-01-25,araña sicario,0.0
+2026-02-01,araña sicario,0.0
+2026-02-08,araña sicario,0.0
+2026-02-15,araña sicario,0.0
+2026-02-22,araña sicario,5.0
+2026-03-01,araña sicario,0.0
+2026-03-08,araña sicario,0.0
+2026-03-15,araña sicario,0.0
+2026-03-22,araña sicario,0.0
+2026-03-29,araña sicario,0.0
+2026-04-05,araña sicario,7.0
+2026-04-12,araña sicario,0.0
+2026-04-19,araña sicario,0.0
+2026-04-26,araña sicario,0.0
+2026-05-03,araña sicario,0.0
+2026-05-10,araña sicario,0.0
+2026-05-17,araña sicario,0.0
+2026-05-24,araña sicario,7.0
+2026-05-31,araña sicario,0.0
+2026-06-07,araña sicario,0.0
+2026-06-14,araña sicario,0.0
+2026-06-21,araña sicario,0.0
+2026-06-28,araña sicario,0.0
+2026-07-05,araña sicario,0.0
+2026-07-12,araña sicario,0.0
+2026-07-19,araña sicario,0.0
+2026-07-26,araña sicario,0.0
+2026-08-02,araña sicario,0.0
+2026-08-09,araña sicario,0.0
+2026-08-16,araña sicario,0.0
+2026-08-23,araña sicario,0.0
+2026-08-30,araña sicario,1.0
+2026-09-06,araña sicario,1.0
+2024-09-08,araña relojera,0.0
+2024-09-15,araña relojera,0.0
+2024-09-22,araña relojera,0.0
+2024-09-29,araña relojera,0.0
+2024-10-06,araña relojera,0.0
+2024-10-13,araña relojera,0.0
+2024-10-20,araña relojera,0.0
+2024-10-27,araña relojera,0.0
+2024-11-03,araña relojera,0.0
+2024-11-10,araña relojera,0.0
+2024-11-17,araña relojera,0.0
+2024-11-24,araña relojera,0.0
+2024-12-01,araña relojera,0.0
+2024-12-08,araña relojera,0.0
+2024-12-15,araña relojera,0.0
+2024-12-22,araña relojera,0.0
+2024-12-29,araña relojera,0.0
+2025-01-05,araña relojera,0.0
+2025-01-12,araña relojera,0.0
+2025-01-19,araña relojera,0.0
+2025-01-26,araña relojera,0.0
+2025-02-02,araña relojera,0.0
+2025-02-09,araña relojera,0.0
+2025-02-16,araña relojera,0.0
+2025-02-23,araña relojera,0.0
+2025-03-02,araña relojera,0.0
+2025-03-09,araña relojera,0.0
+2025-03-16,araña relojera,0.0
+2025-03-23,araña relojera,0.0
+2025-03-30,araña relojera,0.0
+2025-04-06,araña relojera,0.0
+2025-04-13,araña relojera,0.0
+2025-04-20,araña relojera,0.0
+2025-04-27,araña relojera,0.0
+2025-05-04,araña relojera,0.0
+2025-05-11,araña relojera,0.0
+2025-05-18,araña relojera,0.0
+2025-05-25,araña relojera,0.0
+2025-06-01,araña relojera,0.0
+2025-06-08,araña relojera,0.0
+2025-06-15,araña relojera,0.0
+2025-06-22,araña relojera,0.0
+2025-06-29,araña relojera,0.0
+2025-07-06,araña relojera,0.0
+2025-07-13,araña relojera,0.0
+2025-07-20,araña relojera,0.0
+2025-07-27,araña relojera,0.0
+2025-08-03,araña relojera,0.0
+2025-08-10,araña relojera,0.0
+2025-08-17,araña relojera,0.0
+2025-08-24,araña relojera,0.0
+2025-08-31,araña relojera,0.0
+2025-09-07,araña relojera,0.0
+2025-09-14,araña relojera,0.0
+2025-09-21,araña relojera,0.0
+2025-09-28,araña relojera,0.0
+2025-10-05,araña relojera,0.0
+2025-10-12,araña relojera,0.0
+2025-10-19,araña relojera,0.0
+2025-10-26,araña relojera,0.0
+2025-11-02,araña relojera,0.0
+2025-11-09,araña relojera,0.0
+2025-11-16,araña relojera,0.0
+2025-11-23,araña relojera,0.0
+2025-11-30,araña relojera,0.0
+2025-12-07,araña relojera,0.0
+2025-12-14,araña relojera,0.0
+2025-12-21,araña relojera,0.0
+2025-12-28,araña relojera,0.0
+2026-01-04,araña relojera,0.0
+2026-01-11,araña relojera,0.0
+2026-01-18,araña relojera,0.0
+2026-01-25,araña relojera,0.0
+2026-02-01,araña relojera,0.0
+2026-02-08,araña relojera,0.0
+2026-02-15,araña relojera,0.0
+2026-02-22,araña relojera,0.0
+2026-03-01,araña relojera,0.0
+2026-03-08,araña relojera,0.0
+2026-03-15,araña relojera,0.0
+2026-03-22,araña relojera,0.0
+2026-03-29,araña relojera,0.0
+2026-04-05,araña relojera,0.0
+2026-04-12,araña relojera,0.0
+2026-04-19,araña relojera,0.0
+2026-04-26,araña relojera,0.0
+2026-05-03,araña relojera,0.0
+2026-05-10,araña relojera,0.0
+2026-05-17,araña relojera,0.0
+2026-05-24,araña relojera,0.0
+2026-05-31,araña relojera,0.0
+2026-06-07,araña relojera,0.0
+2026-06-14,araña relojera,0.0
+2026-06-21,araña relojera,0.0
+2026-06-28,araña relojera,0.0
+2026-07-05,araña relojera,0.0
+2026-07-12,araña relojera,0.0
+2026-07-19,araña relojera,0.0
+2026-07-26,araña relojera,0.0
+2026-08-02,araña relojera,0.0
+2026-08-09,araña relojera,0.0
+2026-08-16,araña relojera,0.0
+2026-08-23,araña relojera,0.0
+2026-08-30,araña relojera,0.0
+2026-09-06,araña relojera,0.0
+2024-09-08,araña tubito,0.0
+2024-09-15,araña tubito,0.0
+2024-09-22,araña tubito,0.0
+2024-09-29,araña tubito,0.0
+2024-10-06,araña tubito,0.0
+2024-10-13,araña tubito,0.0
+2024-10-20,araña tubito,0.0
+2024-10-27,araña tubito,0.0
+2024-11-03,araña tubito,0.0
+2024-11-10,araña tubito,0.0
+2024-11-17,araña tubito,0.0
+2024-11-24,araña tubito,0.0
+2024-12-01,araña tubito,0.0
+2024-12-08,araña tubito,0.0
+2024-12-15,araña tubito,0.0
+2024-12-22,araña tubito,0.0
+2024-12-29,araña tubito,0.0
+2025-01-05,araña tubito,0.0
+2025-01-12,araña tubito,0.0
+2025-01-19,araña tubito,0.0
+2025-01-26,araña tubito,0.0
+2025-02-02,araña tubito,0.0
+2025-02-09,araña tubito,0.0
+2025-02-16,araña tubito,0.0
+2025-02-23,araña tubito,0.0
+2025-03-02,araña tubito,0.0
+2025-03-09,araña tubito,0.0
+2025-03-16,araña tubito,0.0
+2025-03-23,araña tubito,0.0
+2025-03-30,araña tubito,0.0
+2025-04-06,araña tubito,0.0
+2025-04-13,araña tubito,0.0
+2025-04-20,araña tubito,0.0
+2025-04-27,araña tubito,0.0
+2025-05-04,araña tubito,0.0
+2025-05-11,araña tubito,0.0
+2025-05-18,araña tubito,0.0
+2025-05-25,araña tubito,0.0
+2025-06-01,araña tubito,0.0
+2025-06-08,araña tubito,0.0
+2025-06-15,araña tubito,0.0
+2025-06-22,araña tubito,0.0
+2025-06-29,araña tubito,0.0
+2025-07-06,araña tubito,0.0
+2025-07-13,araña tubito,0.0
+2025-07-20,araña tubito,0.0
+2025-07-27,araña tubito,0.0
+2025-08-03,araña tubito,0.0
+2025-08-10,araña tubito,0.0
+2025-08-17,araña tubito,0.0
+2025-08-24,araña tubito,0.0
+2025-08-31,araña tubito,0.0
+2025-09-07,araña tubito,0.0
+2025-09-14,araña tubito,0.0
+2025-09-21,araña tubito,0.0
+2025-09-28,araña tubito,0.0
+2025-10-05,araña tubito,0.0
+2025-10-12,araña tubito,0.0
+2025-10-19,araña tubito,0.0
+2025-10-26,araña tubito,0.0
+2025-11-02,araña tubito,0.0
+2025-11-09,araña tubito,0.0
+2025-11-16,araña tubito,0.0
+2025-11-23,araña tubito,6.0
+2025-11-30,araña tubito,0.0
+2025-12-07,araña tubito,0.0
+2025-12-14,araña tubito,0.0
+2025-12-21,araña tubito,0.0
+2025-12-28,araña tubito,0.0
+2026-01-04,araña tubito,0.0
+2026-01-11,araña tubito,0.0
+2026-01-18,araña tubito,0.0
+2026-01-25,araña tubito,0.0
+2026-02-01,araña tubito,0.0
+2026-02-08,araña tubito,0.0
+2026-02-15,araña tubito,0.0
+2026-02-22,araña tubito,0.0
+2026-03-01,araña tubito,0.0
+2026-03-08,araña tubito,0.0
+2026-03-15,araña tubito,0.0
+2026-03-22,araña tubito,0.0
+2026-03-29,araña tubito,0.0
+2026-04-05,araña tubito,0.0
+2026-04-12,araña tubito,0.0
+2026-04-19,araña tubito,0.0
+2026-04-26,araña tubito,0.0
+2026-05-03,araña tubito,0.0
+2026-05-10,araña tubito,0.0
+2026-05-17,araña tubito,0.0
+2026-05-24,araña tubito,0.0
+2026-05-31,araña tubito,0.0
+2026-06-07,araña tubito,0.0
+2026-06-14,araña tubito,0.0
+2026-06-21,araña tubito,0.0
+2026-06-28,araña tubito,0.0
+2026-07-05,araña tubito,0.0
+2026-07-12,araña tubito,0.0
+2026-07-19,araña tubito,0.0
+2026-07-26,araña tubito,0.0
+2026-08-02,araña tubito,0.0
+2026-08-09,araña tubito,0.0
+2026-08-16,araña tubito,0.0
+2026-08-23,araña tubito,0.0
+2026-08-30,araña tubito,0.0
+2026-09-06,araña tubito,0.0
+2024-09-08,arañon del monte,0.0
+2024-09-15,arañon del monte,0.0
+2024-09-22,arañon del monte,0.0
+2024-09-29,arañon del monte,0.0
+2024-10-06,arañon del monte,0.0
+2024-10-13,arañon del monte,0.0
+2024-10-20,arañon del monte,0.0
+2024-10-27,arañon del monte,0.0
+2024-11-03,arañon del monte,0.0
+2024-11-10,arañon del monte,0.0
+2024-11-17,arañon del monte,0.0
+2024-11-24,arañon del monte,0.0
+2024-12-01,arañon del monte,0.0
+2024-12-08,arañon del monte,0.0
+2024-12-15,arañon del monte,0.0
+2024-12-22,arañon del monte,0.0
+2024-12-29,arañon del monte,0.0
+2025-01-05,arañon del monte,0.0
+2025-01-12,arañon del monte,0.0
+2025-01-19,arañon del monte,0.0
+2025-01-26,arañon del monte,0.0
+2025-02-02,arañon del monte,0.0
+2025-02-09,arañon del monte,0.0
+2025-02-16,arañon del monte,0.0
+2025-02-23,arañon del monte,0.0
+2025-03-02,arañon del monte,0.0
+2025-03-09,arañon del monte,0.0
+2025-03-16,arañon del monte,0.0
+2025-03-23,arañon del monte,0.0
+2025-03-30,arañon del monte,0.0
+2025-04-06,arañon del monte,0.0
+2025-04-13,arañon del monte,0.0
+2025-04-20,arañon del monte,0.0
+2025-04-27,arañon del monte,0.0
+2025-05-04,arañon del monte,0.0
+2025-05-11,arañon del monte,0.0
+2025-05-18,arañon del monte,0.0
+2025-05-25,arañon del monte,0.0
+2025-06-01,arañon del monte,0.0
+2025-06-08,arañon del monte,0.0
+2025-06-15,arañon del monte,0.0
+2025-06-22,arañon del monte,0.0
+2025-06-29,arañon del monte,0.0
+2025-07-06,arañon del monte,0.0
+2025-07-13,arañon del monte,0.0
+2025-07-20,arañon del monte,0.0
+2025-07-27,arañon del monte,0.0
+2025-08-03,arañon del monte,0.0
+2025-08-10,arañon del monte,0.0
+2025-08-17,arañon del monte,0.0
+2025-08-24,arañon del monte,0.0
+2025-08-31,arañon del monte,0.0
+2025-09-07,arañon del monte,0.0
+2025-09-14,arañon del monte,0.0
+2025-09-21,arañon del monte,0.0
+2025-09-28,arañon del monte,0.0
+2025-10-05,arañon del monte,0.0
+2025-10-12,arañon del monte,0.0
+2025-10-19,arañon del monte,0.0
+2025-10-26,arañon del monte,0.0
+2025-11-02,arañon del monte,0.0
+2025-11-09,arañon del monte,0.0
+2025-11-16,arañon del monte,0.0
+2025-11-23,arañon del monte,0.0
+2025-11-30,arañon del monte,0.0
+2025-12-07,arañon del monte,0.0
+2025-12-14,arañon del monte,0.0
+2025-12-21,arañon del monte,0.0
+2025-12-28,arañon del monte,0.0
+2026-01-04,arañon del monte,0.0
+2026-01-11,arañon del monte,0.0
+2026-01-18,arañon del monte,0.0
+2026-01-25,arañon del monte,0.0
+2026-02-01,arañon del monte,0.0
+2026-02-08,arañon del monte,0.0
+2026-02-15,arañon del monte,0.0
+2026-02-22,arañon del monte,0.0
+2026-03-01,arañon del monte,0.0
+2026-03-08,arañon del monte,0.0
+2026-03-15,arañon del monte,0.0
+2026-03-22,arañon del monte,0.0
+2026-03-29,arañon del monte,0.0
+2026-04-05,arañon del monte,0.0
+2026-04-12,arañon del monte,0.0
+2026-04-19,arañon del monte,0.0
+2026-04-26,arañon del monte,0.0
+2026-05-03,arañon del monte,0.0
+2026-05-10,arañon del monte,0.0
+2026-05-17,arañon del monte,0.0
+2026-05-24,arañon del monte,0.0
+2026-05-31,arañon del monte,0.0
+2026-06-07,arañon del monte,0.0
+2026-06-14,arañon del monte,0.0
+2026-06-21,arañon del monte,0.0
+2026-06-28,arañon del monte,0.0
+2026-07-05,arañon del monte,0.0
+2026-07-12,arañon del monte,0.0
+2026-07-19,arañon del monte,0.0
+2026-07-26,arañon del monte,0.0
+2026-08-02,arañon del monte,0.0
+2026-08-09,arañon del monte,0.0
+2026-08-16,arañon del monte,0.0
+2026-08-23,arañon del monte,0.0
+2026-08-30,arañon del monte,0.0
+2026-09-06,arañon del monte,0.0
+2024-09-08,araña cangrejo,5.0
+2024-09-15,araña cangrejo,0.0
+2024-09-22,araña cangrejo,0.0
+2024-09-29,araña cangrejo,0.0
+2024-10-06,araña cangrejo,5.0
+2024-10-13,araña cangrejo,0.0
+2024-10-20,araña cangrejo,0.0
+2024-10-27,araña cangrejo,0.0
+2024-11-03,araña cangrejo,0.0
+2024-11-10,araña cangrejo,5.0
+2024-11-17,araña cangrejo,8.0
+2024-11-24,araña cangrejo,5.0
+2024-12-01,araña cangrejo,0.0
+2024-12-08,araña cangrejo,0.0
+2024-12-15,araña cangrejo,6.0
+2024-12-22,araña cangrejo,0.0
+2024-12-29,araña cangrejo,0.0
+2025-01-05,araña cangrejo,0.0
+2025-01-12,araña cangrejo,0.0
+2025-01-19,araña cangrejo,7.0
+2025-01-26,araña cangrejo,8.0
+2025-02-02,araña cangrejo,6.0
+2025-02-09,araña cangrejo,0.0
+2025-02-16,araña cangrejo,7.0
+2025-02-23,araña cangrejo,0.0
+2025-03-02,araña cangrejo,0.0
+2025-03-09,araña cangrejo,0.0
+2025-03-16,araña cangrejo,0.0
+2025-03-23,araña cangrejo,0.0
+2025-03-30,araña cangrejo,6.0
+2025-04-06,araña cangrejo,0.0
+2025-04-13,araña cangrejo,0.0
+2025-04-20,araña cangrejo,0.0
+2025-04-27,araña cangrejo,0.0
+2025-05-04,araña cangrejo,0.0
+2025-05-11,araña cangrejo,0.0
+2025-05-18,araña cangrejo,7.0
+2025-05-25,araña cangrejo,0.0
+2025-06-01,araña cangrejo,0.0
+2025-06-08,araña cangrejo,0.0
+2025-06-15,araña cangrejo,0.0
+2025-06-22,araña cangrejo,6.0
+2025-06-29,araña cangrejo,0.0
+2025-07-06,araña cangrejo,6.0
+2025-07-13,araña cangrejo,0.0
+2025-07-20,araña cangrejo,0.0
+2025-07-27,araña cangrejo,0.0
+2025-08-03,araña cangrejo,0.0
+2025-08-10,araña cangrejo,0.0
+2025-08-17,araña cangrejo,0.0
+2025-08-24,araña cangrejo,0.0
+2025-08-31,araña cangrejo,0.0
+2025-09-07,araña cangrejo,0.0
+2025-09-14,araña cangrejo,0.0
+2025-09-21,araña cangrejo,0.0
+2025-09-28,araña cangrejo,0.0
+2025-10-05,araña cangrejo,0.0
+2025-10-12,araña cangrejo,0.0
+2025-10-19,araña cangrejo,0.0
+2025-10-26,araña cangrejo,0.0
+2025-11-02,araña cangrejo,0.0
+2025-11-09,araña cangrejo,0.0
+2025-11-16,araña cangrejo,6.0
+2025-11-23,araña cangrejo,6.0
+2025-11-30,araña cangrejo,0.0
+2025-12-07,araña cangrejo,0.0
+2025-12-14,araña cangrejo,0.0
+2025-12-21,araña cangrejo,7.0
+2025-12-28,araña cangrejo,0.0
+2026-01-04,araña cangrejo,0.0
+2026-01-11,araña cangrejo,0.0
+2026-01-18,araña cangrejo,0.0
+2026-01-25,araña cangrejo,0.0
+2026-02-01,araña cangrejo,8.0
+2026-02-08,araña cangrejo,0.0
+2026-02-15,araña cangrejo,0.0
+2026-02-22,araña cangrejo,0.0
+2026-03-01,araña cangrejo,0.0
+2026-03-08,araña cangrejo,0.0
+2026-03-15,araña cangrejo,0.0
+2026-03-22,araña cangrejo,0.0
+2026-03-29,araña cangrejo,7.0
+2026-04-05,araña cangrejo,0.0
+2026-04-12,araña cangrejo,0.0
+2026-04-19,araña cangrejo,0.0
+2026-04-26,araña cangrejo,0.0
+2026-05-03,araña cangrejo,0.0
+2026-05-10,araña cangrejo,0.0
+2026-05-17,araña cangrejo,0.0
+2026-05-24,araña cangrejo,0.0
+2026-05-31,araña cangrejo,0.0
+2026-06-07,araña cangrejo,0.0
+2026-06-14,araña cangrejo,0.0
+2026-06-21,araña cangrejo,7.0
+2026-06-28,araña cangrejo,0.0
+2026-07-05,araña cangrejo,0.0
+2026-07-12,araña cangrejo,0.0
+2026-07-19,araña cangrejo,0.0
+2026-07-26,araña cangrejo,0.0
+2026-08-02,araña cangrejo,0.0
+2026-08-09,araña cangrejo,0.0
+2026-08-16,araña cangrejo,0.0
+2026-08-23,araña cangrejo,1.0
+2026-08-30,araña cangrejo,3.0
+2026-09-06,araña cangrejo,3.0
+2024-09-08,opilon,0.0
+2024-09-15,opilon,0.0
+2024-09-22,opilon,0.0
+2024-09-29,opilon,0.0
+2024-10-06,opilon,0.0
+2024-10-13,opilon,0.0
+2024-10-20,opilon,0.0
+2024-10-27,opilon,0.0
+2024-11-03,opilon,0.0
+2024-11-10,opilon,0.0
+2024-11-17,opilon,0.0
+2024-11-24,opilon,0.0
+2024-12-01,opilon,0.0
+2024-12-08,opilon,0.0
+2024-12-15,opilon,0.0
+2024-12-22,opilon,0.0
+2024-12-29,opilon,0.0
+2025-01-05,opilon,0.0
+2025-01-12,opilon,0.0
+2025-01-19,opilon,0.0
+2025-01-26,opilon,0.0
+2025-02-02,opilon,0.0
+2025-02-09,opilon,0.0
+2025-02-16,opilon,0.0
+2025-02-23,opilon,0.0
+2025-03-02,opilon,0.0
+2025-03-09,opilon,0.0
+2025-03-16,opilon,0.0
+2025-03-23,opilon,0.0
+2025-03-30,opilon,0.0
+2025-04-06,opilon,0.0
+2025-04-13,opilon,0.0
+2025-04-20,opilon,0.0
+2025-04-27,opilon,0.0
+2025-05-04,opilon,0.0
+2025-05-11,opilon,0.0
+2025-05-18,opilon,0.0
+2025-05-25,opilon,0.0
+2025-06-01,opilon,0.0
+2025-06-08,opilon,0.0
+2025-06-15,opilon,0.0
+2025-06-22,opilon,0.0
+2025-06-29,opilon,0.0
+2025-07-06,opilon,0.0
+2025-07-13,opilon,0.0
+2025-07-20,opilon,0.0
+2025-07-27,opilon,0.0
+2025-08-03,opilon,0.0
+2025-08-10,opilon,0.0
+2025-08-17,opilon,0.0
+2025-08-24,opilon,0.0
+2025-08-31,opilon,0.0
+2025-09-07,opilon,0.0
+2025-09-14,opilon,0.0
+2025-09-21,opilon,0.0
+2025-09-28,opilon,0.0
+2025-10-05,opilon,0.0
+2025-10-12,opilon,0.0
+2025-10-19,opilon,0.0
+2025-10-26,opilon,0.0
+2025-11-02,opilon,0.0
+2025-11-09,opilon,0.0
+2025-11-16,opilon,0.0
+2025-11-23,opilon,0.0
+2025-11-30,opilon,0.0
+2025-12-07,opilon,0.0
+2025-12-14,opilon,0.0
+2025-12-21,opilon,0.0
+2025-12-28,opilon,0.0
+2026-01-04,opilon,0.0
+2026-01-11,opilon,0.0
+2026-01-18,opilon,0.0
+2026-01-25,opilon,0.0
+2026-02-01,opilon,0.0
+2026-02-08,opilon,0.0
+2026-02-15,opilon,0.0
+2026-02-22,opilon,0.0
+2026-03-01,opilon,0.0
+2026-03-08,opilon,0.0
+2026-03-15,opilon,0.0
+2026-03-22,opilon,0.0
+2026-03-29,opilon,0.0
+2026-04-05,opilon,0.0
+2026-04-12,opilon,0.0
+2026-04-19,opilon,0.0
+2026-04-26,opilon,0.0
+2026-05-03,opilon,0.0
+2026-05-10,opilon,0.0
+2026-05-17,opilon,0.0
+2026-05-24,opilon,0.0
+2026-05-31,opilon,0.0
+2026-06-07,opilon,0.0
+2026-06-14,opilon,0.0
+2026-06-21,opilon,0.0
+2026-06-28,opilon,0.0
+2026-07-05,opilon,0.0
+2026-07-12,opilon,0.0
+2026-07-19,opilon,0.0
+2026-07-26,opilon,0.0
+2026-08-02,opilon,0.0
+2026-08-09,opilon,0.0
+2026-08-16,opilon,0.0
+2026-08-23,opilon,0.0
+2026-08-30,opilon,0.0
+2026-09-06,opilon,0.0
+2024-09-08,araña pollito,10.0
+2024-09-15,araña pollito,19.0
+2024-09-22,araña pollito,5.0
+2024-09-29,araña pollito,9.0
+2024-10-06,araña pollito,10.0
+2024-10-13,araña pollito,10.0
+2024-10-20,araña pollito,9.0
+2024-10-27,araña pollito,18.0
+2024-11-03,araña pollito,16.0
+2024-11-10,araña pollito,8.0
+2024-11-17,araña pollito,15.0
+2024-11-24,araña pollito,14.0
+2024-12-01,araña pollito,11.0
+2024-12-08,araña pollito,16.0
+2024-12-15,araña pollito,11.0
+2024-12-22,araña pollito,17.0
+2024-12-29,araña pollito,15.0
+2025-01-05,araña pollito,16.0
+2025-01-12,araña pollito,14.0
+2025-01-19,araña pollito,24.0
+2025-01-26,araña pollito,14.0
+2025-02-02,araña pollito,14.0
+2025-02-09,araña pollito,17.0
+2025-02-16,araña pollito,18.0
+2025-02-23,araña pollito,16.0
+2025-03-02,araña pollito,12.0
+2025-03-09,araña pollito,12.0
+2025-03-16,araña pollito,6.0
+2025-03-23,araña pollito,10.0
+2025-03-30,araña pollito,10.0
+2025-04-06,araña pollito,11.0
+2025-04-13,araña pollito,11.0
+2025-04-20,araña pollito,5.0
+2025-04-27,araña pollito,0.0
+2025-05-04,araña pollito,12.0
+2025-05-11,araña pollito,8.0
+2025-05-18,araña pollito,9.0
+2025-05-25,araña pollito,6.0
+2025-06-01,araña pollito,6.0
+2025-06-08,araña pollito,9.0
+2025-06-15,araña pollito,0.0
+2025-06-22,araña pollito,6.0
+2025-06-29,araña pollito,6.0
+2025-07-06,araña pollito,0.0
+2025-07-13,araña pollito,6.0
+2025-07-20,araña pollito,6.0
+2025-07-27,araña pollito,5.0
+2025-08-03,araña pollito,8.0
+2025-08-10,araña pollito,8.0
+2025-08-17,araña pollito,6.0
+2025-08-24,araña pollito,0.0
+2025-08-31,araña pollito,7.0
+2025-09-07,araña pollito,8.0
+2025-09-14,araña pollito,14.0
+2025-09-21,araña pollito,7.0
+2025-09-28,araña pollito,11.0
+2025-10-05,araña pollito,11.0
+2025-10-12,araña pollito,14.0
+2025-10-19,araña pollito,16.0
+2025-10-26,araña pollito,17.0
+2025-11-02,araña pollito,16.0
+2025-11-09,araña pollito,13.0
+2025-11-16,araña pollito,23.0
+2025-11-23,araña pollito,13.0
+2025-11-30,araña pollito,17.0
+2025-12-07,araña pollito,20.0
+2025-12-14,araña pollito,14.0
+2025-12-21,araña pollito,15.0
+2025-12-28,araña pollito,22.0
+2026-01-04,araña pollito,17.0
+2026-01-11,araña pollito,15.0
+2026-01-18,araña pollito,14.0
+2026-01-25,araña pollito,16.0
+2026-02-01,araña pollito,19.0
+2026-02-08,araña pollito,16.0
+2026-02-15,araña pollito,14.0
+2026-02-22,araña pollito,15.0
+2026-03-01,araña pollito,18.0
+2026-03-08,araña pollito,9.0
+2026-03-15,araña pollito,11.0
+2026-03-22,araña pollito,15.0
+2026-03-29,araña pollito,14.0
+2026-04-05,araña pollito,15.0
+2026-04-12,araña pollito,11.0
+2026-04-19,araña pollito,11.0
+2026-04-26,araña pollito,12.0
+2026-05-03,araña pollito,8.0
+2026-05-10,araña pollito,12.0
+2026-05-17,araña pollito,8.0
+2026-05-24,araña pollito,7.0
+2026-05-31,araña pollito,9.0
+2026-06-07,araña pollito,8.0
+2026-06-14,araña pollito,5.0
+2026-06-21,araña pollito,6.0
+2026-06-28,araña pollito,8.0
+2026-07-05,araña pollito,6.0
+2026-07-12,araña pollito,8.0
+2026-07-19,araña pollito,6.0
+2026-07-26,araña pollito,11.0
+2026-08-02,araña pollito,5.0
+2026-08-09,araña pollito,6.0
+2026-08-16,araña pollito,6.0
+2026-08-23,araña pollito,2.0
+2026-08-30,araña pollito,7.0
+2026-09-06,araña pollito,7.0
+2024-09-08,araña falsa viuda,0.0
+2024-09-15,araña falsa viuda,0.0
+2024-09-22,araña falsa viuda,0.0
+2024-09-29,araña falsa viuda,0.0
+2024-10-06,araña falsa viuda,0.0
+2024-10-13,araña falsa viuda,0.0
+2024-10-20,araña falsa viuda,0.0
+2024-10-27,araña falsa viuda,0.0
+2024-11-03,araña falsa viuda,0.0
+2024-11-10,araña falsa viuda,0.0
+2024-11-17,araña falsa viuda,0.0
+2024-11-24,araña falsa viuda,0.0
+2024-12-01,araña falsa viuda,0.0
+2024-12-08,araña falsa viuda,0.0
+2024-12-15,araña falsa viuda,0.0
+2024-12-22,araña falsa viuda,0.0
+2024-12-29,araña falsa viuda,0.0
+2025-01-05,araña falsa viuda,0.0
+2025-01-12,araña falsa viuda,0.0
+2025-01-19,araña falsa viuda,0.0
+2025-01-26,araña falsa viuda,0.0
+2025-02-02,araña falsa viuda,0.0
+2025-02-09,araña falsa viuda,0.0
+2025-02-16,araña falsa viuda,0.0
+2025-02-23,araña falsa viuda,0.0
+2025-03-02,araña falsa viuda,0.0
+2025-03-09,araña falsa viuda,0.0
+2025-03-16,araña falsa viuda,0.0
+2025-03-23,araña falsa viuda,0.0
+2025-03-30,araña falsa viuda,0.0
+2025-04-06,araña falsa viuda,0.0
+2025-04-13,araña falsa viuda,0.0
+2025-04-20,araña falsa viuda,0.0
+2025-04-27,araña falsa viuda,0.0
+2025-05-04,araña falsa viuda,0.0
+2025-05-11,araña falsa viuda,0.0
+2025-05-18,araña falsa viuda,0.0
+2025-05-25,araña falsa viuda,0.0
+2025-06-01,araña falsa viuda,0.0
+2025-06-08,araña falsa viuda,0.0
+2025-06-15,araña falsa viuda,0.0
+2025-06-22,araña falsa viuda,0.0
+2025-06-29,araña falsa viuda,0.0
+2025-07-06,araña falsa viuda,0.0
+2025-07-13,araña falsa viuda,0.0
+2025-07-20,araña falsa viuda,0.0
+2025-07-27,araña falsa viuda,0.0
+2025-08-03,araña falsa viuda,0.0
+2025-08-10,araña falsa viuda,0.0
+2025-08-17,araña falsa viuda,0.0
+2025-08-24,araña falsa viuda,0.0
+2025-08-31,araña falsa viuda,0.0
+2025-09-07,araña falsa viuda,0.0
+2025-09-14,araña falsa viuda,0.0
+2025-09-21,araña falsa viuda,0.0
+2025-09-28,araña falsa viuda,0.0
+2025-10-05,araña falsa viuda,0.0
+2025-10-12,araña falsa viuda,0.0
+2025-10-19,araña falsa viuda,0.0
+2025-10-26,araña falsa viuda,0.0
+2025-11-02,araña falsa viuda,0.0
+2025-11-09,araña falsa viuda,0.0
+2025-11-16,araña falsa viuda,0.0
+2025-11-23,araña falsa viuda,0.0
+2025-11-30,araña falsa viuda,0.0
+2025-12-07,araña falsa viuda,0.0
+2025-12-14,araña falsa viuda,0.0
+2025-12-21,araña falsa viuda,0.0
+2025-12-28,araña falsa viuda,0.0
+2026-01-04,araña falsa viuda,0.0
+2026-01-11,araña falsa viuda,0.0
+2026-01-18,araña falsa viuda,0.0
+2026-01-25,araña falsa viuda,0.0
+2026-02-01,araña falsa viuda,0.0
+2026-02-08,araña falsa viuda,0.0
+2026-02-15,araña falsa viuda,0.0
+2026-02-22,araña falsa viuda,0.0
+2026-03-01,araña falsa viuda,0.0
+2026-03-08,araña falsa viuda,0.0
+2026-03-15,araña falsa viuda,0.0
+2026-03-22,araña falsa viuda,0.0
+2026-03-29,araña falsa viuda,0.0
+2026-04-05,araña falsa viuda,0.0
+2026-04-12,araña falsa viuda,0.0
+2026-04-19,araña falsa viuda,0.0
+2026-04-26,araña falsa viuda,0.0
+2026-05-03,araña falsa viuda,0.0
+2026-05-10,araña falsa viuda,0.0
+2026-05-17,araña falsa viuda,0.0
+2026-05-24,araña falsa viuda,0.0
+2026-05-31,araña falsa viuda,0.0
+2026-06-07,araña falsa viuda,0.0
+2026-06-14,araña falsa viuda,0.0
+2026-06-21,araña falsa viuda,0.0
+2026-06-28,araña falsa viuda,0.0
+2026-07-05,araña falsa viuda,0.0
+2026-07-12,araña falsa viuda,0.0
+2026-07-19,araña falsa viuda,0.0
+2026-07-26,araña falsa viuda,0.0
+2026-08-02,araña falsa viuda,0.0
+2026-08-09,araña falsa viuda,0.0
+2026-08-16,araña falsa viuda,0.0
+2026-08-23,araña falsa viuda,0.0
+2026-08-30,araña falsa viuda,1.0
+2026-09-06,araña falsa viuda,1.0
+2024-09-08,araña camello,0.0
+2024-09-15,araña camello,0.0
+2024-09-22,araña camello,0.0
+2024-09-29,araña camello,0.0
+2024-10-06,araña camello,0.0
+2024-10-13,araña camello,0.0
+2024-10-20,araña camello,0.0
+2024-10-27,araña camello,0.0
+2024-11-03,araña camello,0.0
+2024-11-10,araña camello,0.0
+2024-11-17,araña camello,0.0
+2024-11-24,araña camello,0.0
+2024-12-01,araña camello,0.0
+2024-12-08,araña camello,0.0
+2024-12-15,araña camello,0.0
+2024-12-22,araña camello,0.0
+2024-12-29,araña camello,0.0
+2025-01-05,araña camello,0.0
+2025-01-12,araña camello,0.0
+2025-01-19,araña camello,0.0
+2025-01-26,araña camello,0.0
+2025-02-02,araña camello,0.0
+2025-02-09,araña camello,0.0
+2025-02-16,araña camello,0.0
+2025-02-23,araña camello,0.0
+2025-03-02,araña camello,0.0
+2025-03-09,araña camello,0.0
+2025-03-16,araña camello,0.0
+2025-03-23,araña camello,0.0
+2025-03-30,araña camello,0.0
+2025-04-06,araña camello,0.0
+2025-04-13,araña camello,0.0
+2025-04-20,araña camello,0.0
+2025-04-27,araña camello,0.0
+2025-05-04,araña camello,0.0
+2025-05-11,araña camello,0.0
+2025-05-18,araña camello,0.0
+2025-05-25,araña camello,0.0
+2025-06-01,araña camello,0.0
+2025-06-08,araña camello,0.0
+2025-06-15,araña camello,0.0
+2025-06-22,araña camello,0.0
+2025-06-29,araña camello,0.0
+2025-07-06,araña camello,0.0
+2025-07-13,araña camello,0.0
+2025-07-20,araña camello,0.0
+2025-07-27,araña camello,0.0
+2025-08-03,araña camello,0.0
+2025-08-10,araña camello,0.0
+2025-08-17,araña camello,0.0
+2025-08-24,araña camello,0.0
+2025-08-31,araña camello,0.0
+2025-09-07,araña camello,0.0
+2025-09-14,araña camello,0.0
+2025-09-21,araña camello,0.0
+2025-09-28,araña camello,0.0
+2025-10-05,araña camello,0.0
+2025-10-12,araña camello,0.0
+2025-10-19,araña camello,0.0
+2025-10-26,araña camello,0.0
+2025-11-02,araña camello,0.0
+2025-11-09,araña camello,0.0
+2025-11-16,araña camello,0.0
+2025-11-23,araña camello,0.0
+2025-11-30,araña camello,0.0
+2025-12-07,araña camello,0.0
+2025-12-14,araña camello,0.0
+2025-12-21,araña camello,7.0
+2025-12-28,araña camello,0.0
+2026-01-04,araña camello,0.0
+2026-01-11,araña camello,0.0
+2026-01-18,araña camello,0.0
+2026-01-25,araña camello,0.0
+2026-02-01,araña camello,0.0
+2026-02-08,araña camello,0.0
+2026-02-15,araña camello,0.0
+2026-02-22,araña camello,0.0
+2026-03-01,araña camello,0.0
+2026-03-08,araña camello,0.0
+2026-03-15,araña camello,0.0
+2026-03-22,araña camello,0.0
+2026-03-29,araña camello,0.0
+2026-04-05,araña camello,0.0
+2026-04-12,araña camello,0.0
+2026-04-19,araña camello,0.0
+2026-04-26,araña camello,0.0
+2026-05-03,araña camello,0.0
+2026-05-10,araña camello,0.0
+2026-05-17,araña camello,0.0
+2026-05-24,araña camello,0.0
+2026-05-31,araña camello,0.0
+2026-06-07,araña camello,0.0
+2026-06-14,araña camello,0.0
+2026-06-21,araña camello,6.0
+2026-06-28,araña camello,0.0
+2026-07-05,araña camello,0.0
+2026-07-12,araña camello,0.0
+2026-07-19,araña camello,0.0
+2026-07-26,araña camello,0.0
+2026-08-02,araña camello,0.0
+2026-08-09,araña camello,0.0
+2026-08-16,araña camello,0.0
+2026-08-23,araña camello,0.0
+2026-08-30,araña camello,1.0
+2026-09-06,araña camello,1.0
+2024-09-08,tarántula,0.0
+2024-09-15,tarántula,0.0
+2024-09-22,tarántula,0.0
+2024-09-29,tarántula,0.0
+2024-10-06,tarántula,5.0
+2024-10-13,tarántula,0.0
+2024-10-20,tarántula,0.0
+2024-10-27,tarántula,0.0
+2024-11-03,tarántula,0.0
+2024-11-10,tarántula,0.0
+2024-11-17,tarántula,0.0
+2024-11-24,tarántula,0.0
+2024-12-01,tarántula,0.0
+2024-12-08,tarántula,0.0
+2024-12-15,tarántula,0.0
+2024-12-22,tarántula,0.0
+2024-12-29,tarántula,0.0
+2025-01-05,tarántula,0.0
+2025-01-12,tarántula,0.0
+2025-01-19,tarántula,0.0
+2025-01-26,tarántula,0.0
+2025-02-02,tarántula,0.0
+2025-02-09,tarántula,0.0
+2025-02-16,tarántula,0.0
+2025-02-23,tarántula,0.0
+2025-03-02,tarántula,0.0
+2025-03-09,tarántula,0.0
+2025-03-16,tarántula,0.0
+2025-03-23,tarántula,0.0
+2025-03-30,tarántula,0.0
+2025-04-06,tarántula,6.0
+2025-04-13,tarántula,0.0
+2025-04-20,tarántula,0.0
+2025-04-27,tarántula,0.0
+2025-05-04,tarántula,0.0
+2025-05-11,tarántula,0.0
+2025-05-18,tarántula,0.0
+2025-05-25,tarántula,0.0
+2025-06-01,tarántula,0.0
+2025-06-08,tarántula,0.0
+2025-06-15,tarántula,0.0
+2025-06-22,tarántula,0.0
+2025-06-29,tarántula,0.0
+2025-07-06,tarántula,0.0
+2025-07-13,tarántula,0.0
+2025-07-20,tarántula,0.0
+2025-07-27,tarántula,0.0
+2025-08-03,tarántula,0.0
+2025-08-10,tarántula,0.0
+2025-08-17,tarántula,6.0
+2025-08-24,tarántula,0.0
+2025-08-31,tarántula,0.0
+2025-09-07,tarántula,0.0
+2025-09-14,tarántula,0.0
+2025-09-21,tarántula,0.0
+2025-09-28,tarántula,0.0
+2025-10-05,tarántula,0.0
+2025-10-12,tarántula,0.0
+2025-10-19,tarántula,0.0
+2025-10-26,tarántula,0.0
+2025-11-02,tarántula,0.0
+2025-11-09,tarántula,0.0
+2025-11-16,tarántula,0.0
+2025-11-23,tarántula,0.0
+2025-11-30,tarántula,0.0
+2025-12-07,tarántula,0.0
+2025-12-14,tarántula,0.0
+2025-12-21,tarántula,0.0
+2025-12-28,tarántula,0.0
+2026-01-04,tarántula,0.0
+2026-01-11,tarántula,6.0
+2026-01-18,tarántula,0.0
+2026-01-25,tarántula,0.0
+2026-02-01,tarántula,0.0
+2026-02-08,tarántula,0.0
+2026-02-15,tarántula,0.0
+2026-02-22,tarántula,0.0
+2026-03-01,tarántula,6.0
+2026-03-08,tarántula,0.0
+2026-03-15,tarántula,0.0
+2026-03-22,tarántula,0.0
+2026-03-29,tarántula,0.0
+2026-04-05,tarántula,0.0
+2026-04-12,tarántula,6.0
+2026-04-19,tarántula,0.0
+2026-04-26,tarántula,0.0
+2026-05-03,tarántula,0.0
+2026-05-10,tarántula,0.0
+2026-05-17,tarántula,0.0
+2026-05-24,tarántula,0.0
+2026-05-31,tarántula,0.0
+2026-06-07,tarántula,0.0
+2026-06-14,tarántula,0.0
+2026-06-21,tarántula,5.0
+2026-06-28,tarántula,0.0
+2026-07-05,tarántula,0.0
+2026-07-12,tarántula,0.0
+2026-07-19,tarántula,0.0
+2026-07-26,tarántula,0.0
+2026-08-02,tarántula,0.0
+2026-08-09,tarántula,0.0
+2026-08-16,tarántula,0.0
+2026-08-23,tarántula,1.0
+2026-08-30,tarántula,3.0
+2026-09-06,tarántula,2.0
+2024-09-08,araña trampera,0.0
+2024-09-15,araña trampera,0.0
+2024-09-22,araña trampera,0.0
+2024-09-29,araña trampera,0.0
+2024-10-06,araña trampera,0.0
+2024-10-13,araña trampera,0.0
+2024-10-20,araña trampera,0.0
+2024-10-27,araña trampera,0.0
+2024-11-03,araña trampera,0.0
+2024-11-10,araña trampera,0.0
+2024-11-17,araña trampera,0.0
+2024-11-24,araña trampera,0.0
+2024-12-01,araña trampera,0.0
+2024-12-08,araña trampera,0.0
+2024-12-15,araña trampera,0.0
+2024-12-22,araña trampera,0.0
+2024-12-29,araña trampera,0.0
+2025-01-05,araña trampera,6.02
+2025-01-12,araña trampera,0.0
+2025-01-19,araña trampera,0.0
+2025-01-26,araña trampera,0.0
+2025-02-02,araña trampera,0.0
+2025-02-09,araña trampera,0.0
+2025-02-16,araña trampera,0.0
+2025-02-23,araña trampera,0.0
+2025-03-02,araña trampera,0.0
+2025-03-09,araña trampera,0.0
+2025-03-16,araña trampera,0.0
+2025-03-23,araña trampera,0.0
+2025-03-30,araña trampera,0.0
+2025-04-06,araña trampera,0.0
+2025-04-13,araña trampera,0.0
+2025-04-20,araña trampera,0.0
+2025-04-27,araña trampera,0.0
+2025-05-04,araña trampera,0.0
+2025-05-11,araña trampera,0.0
+2025-05-18,araña trampera,0.0
+2025-05-25,araña trampera,0.0
+2025-06-01,araña trampera,0.0
+2025-06-08,araña trampera,0.0
+2025-06-15,araña trampera,0.0
+2025-06-22,araña trampera,0.0
+2025-06-29,araña trampera,0.0
+2025-07-06,araña trampera,0.0
+2025-07-13,araña trampera,0.0
+2025-07-20,araña trampera,0.0
+2025-07-27,araña trampera,0.0
+2025-08-03,araña trampera,0.0
+2025-08-10,araña trampera,0.0
+2025-08-17,araña trampera,0.0
+2025-08-24,araña trampera,0.0
+2025-08-31,araña trampera,0.0
+2025-09-07,araña trampera,0.0
+2025-09-14,araña trampera,0.0
+2025-09-21,araña trampera,0.0
+2025-09-28,araña trampera,0.0
+2025-10-05,araña trampera,0.0
+2025-10-12,araña trampera,0.0
+2025-10-19,araña trampera,0.0
+2025-10-26,araña trampera,0.0
+2025-11-02,araña trampera,0.0
+2025-11-09,araña trampera,0.0
+2025-11-16,araña trampera,0.0
+2025-11-23,araña trampera,0.0
+2025-11-30,araña trampera,0.0
+2025-12-07,araña trampera,0.0
+2025-12-14,araña trampera,0.0
+2025-12-21,araña trampera,0.0
+2025-12-28,araña trampera,0.0
+2026-01-04,araña trampera,0.0
+2026-01-11,araña trampera,0.0
+2026-01-18,araña trampera,0.0
+2026-01-25,araña trampera,0.0
+2026-02-01,araña trampera,0.0
+2026-02-08,araña trampera,0.0
+2026-02-15,araña trampera,0.0
+2026-02-22,araña trampera,0.0
+2026-03-01,araña trampera,0.0
+2026-03-08,araña trampera,0.0
+2026-03-15,araña trampera,0.0
+2026-03-22,araña trampera,0.0
+2026-03-29,araña trampera,0.0
+2026-04-05,araña trampera,0.0
+2026-04-12,araña trampera,0.0
+2026-04-19,araña trampera,0.0
+2026-04-26,araña trampera,0.0
+2026-05-03,araña trampera,0.0
+2026-05-10,araña trampera,0.0
+2026-05-17,araña trampera,0.0
+2026-05-24,araña trampera,0.0
+2026-05-31,araña trampera,0.0
+2026-06-07,araña trampera,0.0
+2026-06-14,araña trampera,0.0
+2026-06-21,araña trampera,0.0
+2026-06-28,araña trampera,0.0
+2026-07-05,araña trampera,0.0
+2026-07-12,araña trampera,0.0
+2026-07-19,araña trampera,0.0
+2026-07-26,araña trampera,0.0
+2026-08-02,araña trampera,0.0
+2026-08-09,araña trampera,0.0
+2026-08-16,araña trampera,0.0
+2026-08-23,araña trampera,0.0
+2026-08-30,araña trampera,0.0
+2026-09-06,araña trampera,0.0
+2024-09-08,araña tejedora,0.0
+2024-09-15,araña tejedora,0.0
+2024-09-22,araña tejedora,0.0
+2024-09-29,araña tejedora,0.0
+2024-10-06,araña tejedora,0.0
+2024-10-13,araña tejedora,0.0
+2024-10-20,araña tejedora,0.0
+2024-10-27,araña tejedora,0.0
+2024-11-03,araña tejedora,0.0
+2024-11-10,araña tejedora,0.0
+2024-11-17,araña tejedora,0.0
+2024-11-24,araña tejedora,5.01
+2024-12-01,araña tejedora,0.0
+2024-12-08,araña tejedora,0.0
+2024-12-15,araña tejedora,0.0
+2024-12-22,araña tejedora,0.0
+2024-12-29,araña tejedora,0.0
+2025-01-05,araña tejedora,0.0
+2025-01-12,araña tejedora,0.0
+2025-01-19,araña tejedora,0.0
+2025-01-26,araña tejedora,0.0
+2025-02-02,araña tejedora,0.0
+2025-02-09,araña tejedora,0.0
+2025-02-16,araña tejedora,0.0
+2025-02-23,araña tejedora,0.0
+2025-03-02,araña tejedora,0.0
+2025-03-09,araña tejedora,0.0
+2025-03-16,araña tejedora,0.0
+2025-03-23,araña tejedora,0.0
+2025-03-30,araña tejedora,0.0
+2025-04-06,araña tejedora,0.0
+2025-04-13,araña tejedora,0.0
+2025-04-20,araña tejedora,0.0
+2025-04-27,araña tejedora,0.0
+2025-05-04,araña tejedora,0.0
+2025-05-11,araña tejedora,0.0
+2025-05-18,araña tejedora,0.0
+2025-05-25,araña tejedora,0.0
+2025-06-01,araña tejedora,0.0
+2025-06-08,araña tejedora,0.0
+2025-06-15,araña tejedora,0.0
+2025-06-22,araña tejedora,0.0
+2025-06-29,araña tejedora,0.0
+2025-07-06,araña tejedora,0.0
+2025-07-13,araña tejedora,0.0
+2025-07-20,araña tejedora,0.0
+2025-07-27,araña tejedora,0.0
+2025-08-03,araña tejedora,0.0
+2025-08-10,araña tejedora,0.0
+2025-08-17,araña tejedora,0.0
+2025-08-24,araña tejedora,0.0
+2025-08-31,araña tejedora,0.0
+2025-09-07,araña tejedora,0.0
+2025-09-14,araña tejedora,0.0
+2025-09-21,araña tejedora,0.0
+2025-09-28,araña tejedora,0.0
+2025-10-05,araña tejedora,0.0
+2025-10-12,araña tejedora,0.0
+2025-10-19,araña tejedora,0.0
+2025-10-26,araña tejedora,0.0
+2025-11-02,araña tejedora,0.0
+2025-11-09,araña tejedora,0.0
+2025-11-16,araña tejedora,0.0
+2025-11-23,araña tejedora,0.0
+2025-11-30,araña tejedora,0.0
+2025-12-07,araña tejedora,0.0
+2025-12-14,araña tejedora,0.0
+2025-12-21,araña tejedora,0.0
+2025-12-28,araña tejedora,0.0
+2026-01-04,araña tejedora,0.0
+2026-01-11,araña tejedora,0.0
+2026-01-18,araña tejedora,0.0
+2026-01-25,araña tejedora,0.0
+2026-02-01,araña tejedora,0.0
+2026-02-08,araña tejedora,0.0
+2026-02-15,araña tejedora,0.0
+2026-02-22,araña tejedora,0.0
+2026-03-01,araña tejedora,0.0
+2026-03-08,araña tejedora,0.0
+2026-03-15,araña tejedora,0.0
+2026-03-22,araña tejedora,0.0
+2026-03-29,araña tejedora,0.0
+2026-04-05,araña tejedora,0.0
+2026-04-12,araña tejedora,0.0
+2026-04-19,araña tejedora,0.0
+2026-04-26,araña tejedora,0.0
+2026-05-03,araña tejedora,0.0
+2026-05-10,araña tejedora,0.0
+2026-05-17,araña tejedora,0.0
+2026-05-24,araña tejedora,0.0
+2026-05-31,araña tejedora,0.0
+2026-06-07,araña tejedora,0.0
+2026-06-14,araña tejedora,0.0
+2026-06-21,araña tejedora,0.0
+2026-06-28,araña tejedora,0.0
+2026-07-05,araña tejedora,0.0
+2026-07-12,araña tejedora,0.0
+2026-07-19,araña tejedora,0.0
+2026-07-26,araña tejedora,0.0
+2026-08-02,araña tejedora,0.0
+2026-08-09,araña tejedora,0.0
+2026-08-16,araña tejedora,0.0
+2026-08-23,araña tejedora,0.0
+2026-08-30,araña tejedora,0.0
+2026-09-06,araña tejedora,0.0
+2024-09-08,viuda negra,14.04
+2024-09-15,viuda negra,24.07
+2024-09-22,viuda negra,26.07
+2024-09-29,viuda negra,14.04
+2024-10-06,viuda negra,18.05
+2024-10-13,viuda negra,19.05
+2024-10-20,viuda negra,25.07
+2024-10-27,viuda negra,30.09
+2024-11-03,viuda negra,16.05
+2024-11-10,viuda negra,21.06
+2024-11-17,viuda negra,19.05
+2024-11-24,viuda negra,18.05
+2024-12-01,viuda negra,24.07
+2024-12-08,viuda negra,17.05
+2024-12-15,viuda negra,26.07
+2024-12-22,viuda negra,29.08
+2024-12-29,viuda negra,29.08
+2025-01-05,viuda negra,30.09
+2025-01-12,viuda negra,20.06
+2025-01-19,viuda negra,21.06
+2025-01-26,viuda negra,30.09
+2025-02-02,viuda negra,29.08
+2025-02-09,viuda negra,29.08
+2025-02-16,viuda negra,22.06
+2025-02-23,viuda negra,22.06
+2025-03-02,viuda negra,15.04
+2025-03-09,viuda negra,16.05
+2025-03-16,viuda negra,19.05
+2025-03-23,viuda negra,8.02
+2025-03-30,viuda negra,16.05
+2025-04-06,viuda negra,22.06
+2025-04-13,viuda negra,15.04
+2025-04-20,viuda negra,24.07
+2025-04-27,viuda negra,18.05
+2025-05-04,viuda negra,18.05
+2025-05-11,viuda negra,16.05
+2025-05-18,viuda negra,15.04
+2025-05-25,viuda negra,26.07
+2025-06-01,viuda negra,87.25
+2025-06-08,viuda negra,53.15
+2025-06-15,viuda negra,39.11
+2025-06-22,viuda negra,27.08
+2025-06-29,viuda negra,29.08
+2025-07-06,viuda negra,22.06
+2025-07-13,viuda negra,22.06
+2025-07-20,viuda negra,25.07
+2025-07-27,viuda negra,26.07
+2025-08-03,viuda negra,16.05
+2025-08-10,viuda negra,24.07
+2025-08-17,viuda negra,22.06
+2025-08-24,viuda negra,24.07
+2025-08-31,viuda negra,19.05
+2025-09-07,viuda negra,19.05
+2025-09-14,viuda negra,38.11
+2025-09-21,viuda negra,76.22
+2025-09-28,viuda negra,26.07
+2025-10-05,viuda negra,26.07
+2025-10-12,viuda negra,22.06
+2025-10-19,viuda negra,18.05
+2025-10-26,viuda negra,29.08
+2025-11-02,viuda negra,18.05
+2025-11-09,viuda negra,22.06
+2025-11-16,viuda negra,20.06
+2025-11-23,viuda negra,29.08
+2025-11-30,viuda negra,20.06
+2025-12-07,viuda negra,24.07
+2025-12-14,viuda negra,20.06
+2025-12-21,viuda negra,30.09
+2025-12-28,viuda negra,28.08
+2026-01-04,viuda negra,29.08
+2026-01-11,viuda negra,30.09
+2026-01-18,viuda negra,33.1
+2026-01-25,viuda negra,30.09
+2026-02-01,viuda negra,33.1
+2026-02-08,viuda negra,26.07
+2026-02-15,viuda negra,28.08
+2026-02-22,viuda negra,26.07
+2026-03-01,viuda negra,21.06
+2026-03-08,viuda negra,17.05
+2026-03-15,viuda negra,18.05
+2026-03-22,viuda negra,18.05
+2026-03-29,viuda negra,18.05
+2026-04-05,viuda negra,21.06
+2026-04-12,viuda negra,18.05
+2026-04-19,viuda negra,19.05
+2026-04-26,viuda negra,16.05
+2026-05-03,viuda negra,16.05
+2026-05-10,viuda negra,18.05
+2026-05-17,viuda negra,20.06
+2026-05-24,viuda negra,15.04
+2026-05-31,viuda negra,16.05
+2026-06-07,viuda negra,15.04
+2026-06-14,viuda negra,11.03
+2026-06-21,viuda negra,10.03
+2026-06-28,viuda negra,17.05
+2026-07-05,viuda negra,12.03
+2026-07-12,viuda negra,16.05
+2026-07-19,viuda negra,18.05
+2026-07-26,viuda negra,18.05
+2026-08-02,viuda negra,26.07
+2026-08-09,viuda negra,25.07
+2026-08-16,viuda negra,22.06
+2026-08-23,viuda negra,23.07
+2026-08-30,viuda negra,16.05
+2026-09-06,viuda negra,16.05
+2024-09-08,araña comechanchitos,0.0
+2024-09-15,araña comechanchitos,0.0
+2024-09-22,araña comechanchitos,0.0
+2024-09-29,araña comechanchitos,0.0
+2024-10-06,araña comechanchitos,0.0
+2024-10-13,araña comechanchitos,0.0
+2024-10-20,araña comechanchitos,0.0
+2024-10-27,araña comechanchitos,0.0
+2024-11-03,araña comechanchitos,0.0
+2024-11-10,araña comechanchitos,0.0
+2024-11-17,araña comechanchitos,0.0
+2024-11-24,araña comechanchitos,0.0
+2024-12-01,araña comechanchitos,0.0
+2024-12-08,araña comechanchitos,0.0
+2024-12-15,araña comechanchitos,0.0
+2024-12-22,araña comechanchitos,0.0
+2024-12-29,araña comechanchitos,0.0
+2025-01-05,araña comechanchitos,0.0
+2025-01-12,araña comechanchitos,0.0
+2025-01-19,araña comechanchitos,0.0
+2025-01-26,araña comechanchitos,0.0
+2025-02-02,araña comechanchitos,0.0
+2025-02-09,araña comechanchitos,0.0
+2025-02-16,araña comechanchitos,0.0
+2025-02-23,araña comechanchitos,0.0
+2025-03-02,araña comechanchitos,0.0
+2025-03-09,araña comechanchitos,0.0
+2025-03-16,araña comechanchitos,0.0
+2025-03-23,araña comechanchitos,0.0
+2025-03-30,araña comechanchitos,0.0
+2025-04-06,araña comechanchitos,0.0
+2025-04-13,araña comechanchitos,0.0
+2025-04-20,araña comechanchitos,0.0
+2025-04-27,araña comechanchitos,0.0
+2025-05-04,araña comechanchitos,0.0
+2025-05-11,araña comechanchitos,0.0
+2025-05-18,araña comechanchitos,0.0
+2025-05-25,araña comechanchitos,0.0
+2025-06-01,araña comechanchitos,0.0
+2025-06-08,araña comechanchitos,0.0
+2025-06-15,araña comechanchitos,0.0
+2025-06-22,araña comechanchitos,0.0
+2025-06-29,araña comechanchitos,0.0
+2025-07-06,araña comechanchitos,0.0
+2025-07-13,araña comechanchitos,0.0
+2025-07-20,araña comechanchitos,0.0
+2025-07-27,araña comechanchitos,0.0
+2025-08-03,araña comechanchitos,0.0
+2025-08-10,araña comechanchitos,0.0
+2025-08-17,araña comechanchitos,0.0
+2025-08-24,araña comechanchitos,0.0
+2025-08-31,araña comechanchitos,0.0
+2025-09-07,araña comechanchitos,0.0
+2025-09-14,araña comechanchitos,0.0
+2025-09-21,araña comechanchitos,0.0
+2025-09-28,araña comechanchitos,0.0
+2025-10-05,araña comechanchitos,0.0
+2025-10-12,araña comechanchitos,0.0
+2025-10-19,araña comechanchitos,0.0
+2025-10-26,araña comechanchitos,0.0
+2025-11-02,araña comechanchitos,0.0
+2025-11-09,araña comechanchitos,0.0
+2025-11-16,araña comechanchitos,0.0
+2025-11-23,araña comechanchitos,0.0
+2025-11-30,araña comechanchitos,0.0
+2025-12-07,araña comechanchitos,0.0
+2025-12-14,araña comechanchitos,0.0
+2025-12-21,araña comechanchitos,0.0
+2025-12-28,araña comechanchitos,0.0
+2026-01-04,araña comechanchitos,0.0
+2026-01-11,araña comechanchitos,0.0
+2026-01-18,araña comechanchitos,0.0
+2026-01-25,araña comechanchitos,0.0
+2026-02-01,araña comechanchitos,0.0
+2026-02-08,araña comechanchitos,0.0
+2026-02-15,araña comechanchitos,0.0
+2026-02-22,araña comechanchitos,0.0
+2026-03-01,araña comechanchitos,0.0
+2026-03-08,araña comechanchitos,0.0
+2026-03-15,araña comechanchitos,0.0
+2026-03-22,araña comechanchitos,0.0
+2026-03-29,araña comechanchitos,0.0
+2026-04-05,araña comechanchitos,0.0
+2026-04-12,araña comechanchitos,0.0
+2026-04-19,araña comechanchitos,0.0
+2026-04-26,araña comechanchitos,0.0
+2026-05-03,araña comechanchitos,0.0
+2026-05-10,araña comechanchitos,0.0
+2026-05-17,araña comechanchitos,0.0
+2026-05-24,araña comechanchitos,0.0
+2026-05-31,araña comechanchitos,0.0
+2026-06-07,araña comechanchitos,0.0
+2026-06-14,araña comechanchitos,0.0
+2026-06-21,araña comechanchitos,0.0
+2026-06-28,araña comechanchitos,0.0
+2026-07-05,araña comechanchitos,0.0
+2026-07-12,araña comechanchitos,0.0
+2026-07-19,araña comechanchitos,0.0
+2026-07-26,araña comechanchitos,0.0
+2026-08-02,araña comechanchitos,0.0
+2026-08-09,araña comechanchitos,0.0
+2026-08-16,araña comechanchitos,0.0
+2026-08-23,araña comechanchitos,0.0
+2026-08-30,araña comechanchitos,0.0
+2026-09-06,araña comechanchitos,0.0
+2024-09-08,araña cabeza de gato,0.0
+2024-09-15,araña cabeza de gato,0.0
+2024-09-22,araña cabeza de gato,0.0
+2024-09-29,araña cabeza de gato,0.0
+2024-10-06,araña cabeza de gato,0.0
+2024-10-13,araña cabeza de gato,0.0
+2024-10-20,araña cabeza de gato,0.0
+2024-10-27,araña cabeza de gato,0.0
+2024-11-03,araña cabeza de gato,0.0
+2024-11-10,araña cabeza de gato,0.0
+2024-11-17,araña cabeza de gato,0.0
+2024-11-24,araña cabeza de gato,0.0
+2024-12-01,araña cabeza de gato,0.0
+2024-12-08,araña cabeza de gato,0.0
+2024-12-15,araña cabeza de gato,0.0
+2024-12-22,araña cabeza de gato,0.0
+2024-12-29,araña cabeza de gato,0.0
+2025-01-05,araña cabeza de gato,0.0
+2025-01-12,araña cabeza de gato,0.0
+2025-01-19,araña cabeza de gato,0.0
+2025-01-26,araña cabeza de gato,0.0
+2025-02-02,araña cabeza de gato,0.0
+2025-02-09,araña cabeza de gato,0.0
+2025-02-16,araña cabeza de gato,0.0
+2025-02-23,araña cabeza de gato,0.0
+2025-03-02,araña cabeza de gato,0.0
+2025-03-09,araña cabeza de gato,0.0
+2025-03-16,araña cabeza de gato,0.0
+2025-03-23,araña cabeza de gato,0.0
+2025-03-30,araña cabeza de gato,0.0
+2025-04-06,araña cabeza de gato,0.0
+2025-04-13,araña cabeza de gato,0.0
+2025-04-20,araña cabeza de gato,0.0
+2025-04-27,araña cabeza de gato,0.0
+2025-05-04,araña cabeza de gato,0.0
+2025-05-11,araña cabeza de gato,0.0
+2025-05-18,araña cabeza de gato,0.0
+2025-05-25,araña cabeza de gato,0.0
+2025-06-01,araña cabeza de gato,0.0
+2025-06-08,araña cabeza de gato,0.0
+2025-06-15,araña cabeza de gato,0.0
+2025-06-22,araña cabeza de gato,0.0
+2025-06-29,araña cabeza de gato,0.0
+2025-07-06,araña cabeza de gato,0.0
+2025-07-13,araña cabeza de gato,0.0
+2025-07-20,araña cabeza de gato,0.0
+2025-07-27,araña cabeza de gato,0.0
+2025-08-03,araña cabeza de gato,0.0
+2025-08-10,araña cabeza de gato,0.0
+2025-08-17,araña cabeza de gato,0.0
+2025-08-24,araña cabeza de gato,0.0
+2025-08-31,araña cabeza de gato,0.0
+2025-09-07,araña cabeza de gato,0.0
+2025-09-14,araña cabeza de gato,0.0
+2025-09-21,araña cabeza de gato,0.0
+2025-09-28,araña cabeza de gato,0.0
+2025-10-05,araña cabeza de gato,0.0
+2025-10-12,araña cabeza de gato,0.0
+2025-10-19,araña cabeza de gato,0.0
+2025-10-26,araña cabeza de gato,0.0
+2025-11-02,araña cabeza de gato,0.0
+2025-11-09,araña cabeza de gato,0.0
+2025-11-16,araña cabeza de gato,0.0
+2025-11-23,araña cabeza de gato,0.0
+2025-11-30,araña cabeza de gato,0.0
+2025-12-07,araña cabeza de gato,0.0
+2025-12-14,araña cabeza de gato,0.0
+2025-12-21,araña cabeza de gato,0.0
+2025-12-28,araña cabeza de gato,0.0
+2026-01-04,araña cabeza de gato,0.0
+2026-01-11,araña cabeza de gato,0.0
+2026-01-18,araña cabeza de gato,0.0
+2026-01-25,araña cabeza de gato,0.0
+2026-02-01,araña cabeza de gato,0.0
+2026-02-08,araña cabeza de gato,0.0
+2026-02-15,araña cabeza de gato,0.0
+2026-02-22,araña cabeza de gato,0.0
+2026-03-01,araña cabeza de gato,0.0
+2026-03-08,araña cabeza de gato,0.0
+2026-03-15,araña cabeza de gato,0.0
+2026-03-22,araña cabeza de gato,0.0
+2026-03-29,araña cabeza de gato,0.0
+2026-04-05,araña cabeza de gato,0.0
+2026-04-12,araña cabeza de gato,0.0
+2026-04-19,araña cabeza de gato,0.0
+2026-04-26,araña cabeza de gato,0.0
+2026-05-03,araña cabeza de gato,0.0
+2026-05-10,araña cabeza de gato,0.0
+2026-05-17,araña cabeza de gato,0.0
+2026-05-24,araña cabeza de gato,0.0
+2026-05-31,araña cabeza de gato,0.0
+2026-06-07,araña cabeza de gato,0.0
+2026-06-14,araña cabeza de gato,0.0
+2026-06-21,araña cabeza de gato,0.0
+2026-06-28,araña cabeza de gato,0.0
+2026-07-05,araña cabeza de gato,0.0
+2026-07-12,araña cabeza de gato,0.0
+2026-07-19,araña cabeza de gato,0.0
+2026-07-26,araña cabeza de gato,0.0
+2026-08-02,araña cabeza de gato,0.0
+2026-08-09,araña cabeza de gato,0.0
+2026-08-16,araña cabeza de gato,0.0
+2026-08-23,araña cabeza de gato,0.0
+2026-08-30,araña cabeza de gato,0.0
+2026-09-06,araña cabeza de gato,0.0
+2024-09-08,araña duende,0.0
+2024-09-15,araña duende,0.0
+2024-09-22,araña duende,0.0
+2024-09-29,araña duende,0.0
+2024-10-06,araña duende,0.0
+2024-10-13,araña duende,0.0
+2024-10-20,araña duende,0.0
+2024-10-27,araña duende,0.0
+2024-11-03,araña duende,0.0
+2024-11-10,araña duende,0.0
+2024-11-17,araña duende,0.0
+2024-11-24,araña duende,0.0
+2024-12-01,araña duende,0.0
+2024-12-08,araña duende,0.0
+2024-12-15,araña duende,0.0
+2024-12-22,araña duende,0.0
+2024-12-29,araña duende,0.0
+2025-01-05,araña duende,0.0
+2025-01-12,araña duende,0.0
+2025-01-19,araña duende,0.0
+2025-01-26,araña duende,0.0
+2025-02-02,araña duende,0.0
+2025-02-09,araña duende,0.0
+2025-02-16,araña duende,0.0
+2025-02-23,araña duende,0.0
+2025-03-02,araña duende,0.0
+2025-03-09,araña duende,0.0
+2025-03-16,araña duende,0.0
+2025-03-23,araña duende,0.0
+2025-03-30,araña duende,0.0
+2025-04-06,araña duende,0.0
+2025-04-13,araña duende,0.0
+2025-04-20,araña duende,0.0
+2025-04-27,araña duende,0.0
+2025-05-04,araña duende,0.0
+2025-05-11,araña duende,0.0
+2025-05-18,araña duende,0.0
+2025-05-25,araña duende,0.0
+2025-06-01,araña duende,0.0
+2025-06-08,araña duende,0.0
+2025-06-15,araña duende,0.0
+2025-06-22,araña duende,0.0
+2025-06-29,araña duende,0.0
+2025-07-06,araña duende,0.0
+2025-07-13,araña duende,0.0
+2025-07-20,araña duende,0.0
+2025-07-27,araña duende,0.0
+2025-08-03,araña duende,0.0
+2025-08-10,araña duende,0.0
+2025-08-17,araña duende,0.0
+2025-08-24,araña duende,0.0
+2025-08-31,araña duende,0.0
+2025-09-07,araña duende,0.0
+2025-09-14,araña duende,0.0
+2025-09-21,araña duende,0.0
+2025-09-28,araña duende,0.0
+2025-10-05,araña duende,0.0
+2025-10-12,araña duende,0.0
+2025-10-19,araña duende,0.0
+2025-10-26,araña duende,0.0
+2025-11-02,araña duende,0.0
+2025-11-09,araña duende,0.0
+2025-11-16,araña duende,0.0
+2025-11-23,araña duende,0.0
+2025-11-30,araña duende,0.0
+2025-12-07,araña duende,0.0
+2025-12-14,araña duende,0.0
+2025-12-21,araña duende,0.0
+2025-12-28,araña duende,0.0
+2026-01-04,araña duende,0.0
+2026-01-11,araña duende,0.0
+2026-01-18,araña duende,0.0
+2026-01-25,araña duende,0.0
+2026-02-01,araña duende,0.0
+2026-02-08,araña duende,0.0
+2026-02-15,araña duende,0.0
+2026-02-22,araña duende,0.0
+2026-03-01,araña duende,0.0
+2026-03-08,araña duende,0.0
+2026-03-15,araña duende,0.0
+2026-03-22,araña duende,0.0
+2026-03-29,araña duende,0.0
+2026-04-05,araña duende,0.0
+2026-04-12,araña duende,0.0
+2026-04-19,araña duende,0.0
+2026-04-26,araña duende,0.0
+2026-05-03,araña duende,0.0
+2026-05-10,araña duende,0.0
+2026-05-17,araña duende,0.0
+2026-05-24,araña duende,0.0
+2026-05-31,araña duende,0.0
+2026-06-07,araña duende,0.0
+2026-06-14,araña duende,0.0
+2026-06-21,araña duende,0.0
+2026-06-28,araña duende,0.0
+2026-07-05,araña duende,0.0
+2026-07-12,araña duende,0.0
+2026-07-19,araña duende,0.0
+2026-07-26,araña duende,0.0
+2026-08-02,araña duende,0.0
+2026-08-09,araña duende,0.0
+2026-08-16,araña duende,0.0
+2026-08-23,araña duende,0.0
+2026-08-30,araña duende,0.0
+2026-09-06,araña duende,0.0
+2024-09-08,araña del boldo,0.0
+2024-09-15,araña del boldo,0.0
+2024-09-22,araña del boldo,0.0
+2024-09-29,araña del boldo,0.0
+2024-10-06,araña del boldo,0.0
+2024-10-13,araña del boldo,0.0
+2024-10-20,araña del boldo,0.0
+2024-10-27,araña del boldo,0.0
+2024-11-03,araña del boldo,0.0
+2024-11-10,araña del boldo,0.0
+2024-11-17,araña del boldo,0.0
+2024-11-24,araña del boldo,0.0
+2024-12-01,araña del boldo,0.0
+2024-12-08,araña del boldo,0.0
+2024-12-15,araña del boldo,0.0
+2024-12-22,araña del boldo,0.0
+2024-12-29,araña del boldo,0.0
+2025-01-05,araña del boldo,0.0
+2025-01-12,araña del boldo,0.0
+2025-01-19,araña del boldo,0.0
+2025-01-26,araña del boldo,0.0
+2025-02-02,araña del boldo,0.0
+2025-02-09,araña del boldo,0.0
+2025-02-16,araña del boldo,0.0
+2025-02-23,araña del boldo,0.0
+2025-03-02,araña del boldo,0.0
+2025-03-09,araña del boldo,0.0
+2025-03-16,araña del boldo,0.0
+2025-03-23,araña del boldo,0.0
+2025-03-30,araña del boldo,0.0
+2025-04-06,araña del boldo,0.0
+2025-04-13,araña del boldo,0.0
+2025-04-20,araña del boldo,0.0
+2025-04-27,araña del boldo,0.0
+2025-05-04,araña del boldo,0.0
+2025-05-11,araña del boldo,0.0
+2025-05-18,araña del boldo,0.0
+2025-05-25,araña del boldo,0.0
+2025-06-01,araña del boldo,0.0
+2025-06-08,araña del boldo,0.0
+2025-06-15,araña del boldo,0.0
+2025-06-22,araña del boldo,0.0
+2025-06-29,araña del boldo,0.0
+2025-07-06,araña del boldo,0.0
+2025-07-13,araña del boldo,0.0
+2025-07-20,araña del boldo,0.0
+2025-07-27,araña del boldo,0.0
+2025-08-03,araña del boldo,0.0
+2025-08-10,araña del boldo,0.0
+2025-08-17,araña del boldo,0.0
+2025-08-24,araña del boldo,0.0
+2025-08-31,araña del boldo,0.0
+2025-09-07,araña del boldo,0.0
+2025-09-14,araña del boldo,0.0
+2025-09-21,araña del boldo,0.0
+2025-09-28,araña del boldo,0.0
+2025-10-05,araña del boldo,0.0
+2025-10-12,araña del boldo,0.0
+2025-10-19,araña del boldo,0.0
+2025-10-26,araña del boldo,0.0
+2025-11-02,araña del boldo,0.0
+2025-11-09,araña del boldo,0.0
+2025-11-16,araña del boldo,0.0
+2025-11-23,araña del boldo,0.0
+2025-11-30,araña del boldo,0.0
+2025-12-07,araña del boldo,0.0
+2025-12-14,araña del boldo,0.0
+2025-12-21,araña del boldo,0.0
+2025-12-28,araña del boldo,0.0
+2026-01-04,araña del boldo,0.0
+2026-01-11,araña del boldo,0.0
+2026-01-18,araña del boldo,0.0
+2026-01-25,araña del boldo,0.0
+2026-02-01,araña del boldo,0.0
+2026-02-08,araña del boldo,0.0
+2026-02-15,araña del boldo,0.0
+2026-02-22,araña del boldo,0.0
+2026-03-01,araña del boldo,0.0
+2026-03-08,araña del boldo,0.0
+2026-03-15,araña del boldo,0.0
+2026-03-22,araña del boldo,0.0
+2026-03-29,araña del boldo,0.0
+2026-04-05,araña del boldo,0.0
+2026-04-12,araña del boldo,0.0
+2026-04-19,araña del boldo,0.0
+2026-04-26,araña del boldo,0.0
+2026-05-03,araña del boldo,0.0
+2026-05-10,araña del boldo,0.0
+2026-05-17,araña del boldo,0.0
+2026-05-24,araña del boldo,0.0
+2026-05-31,araña del boldo,0.0
+2026-06-07,araña del boldo,0.0
+2026-06-14,araña del boldo,0.0
+2026-06-21,araña del boldo,0.0
+2026-06-28,araña del boldo,0.0
+2026-07-05,araña del boldo,0.0
+2026-07-12,araña del boldo,0.0
+2026-07-19,araña del boldo,0.0
+2026-07-26,araña del boldo,0.0
+2026-08-02,araña del boldo,0.0
+2026-08-09,araña del boldo,0.0
+2026-08-16,araña del boldo,0.0
+2026-08-23,araña del boldo,0.0
+2026-08-30,araña del boldo,0.0
+2026-09-06,araña del boldo,0.0
+2024-09-08,araña plana,0.0
+2024-09-15,araña plana,0.0
+2024-09-22,araña plana,0.0
+2024-09-29,araña plana,0.0
+2024-10-06,araña plana,0.0
+2024-10-13,araña plana,0.0
+2024-10-20,araña plana,0.0
+2024-10-27,araña plana,0.0
+2024-11-03,araña plana,0.0
+2024-11-10,araña plana,0.0
+2024-11-17,araña plana,0.0
+2024-11-24,araña plana,0.0
+2024-12-01,araña plana,0.0
+2024-12-08,araña plana,0.0
+2024-12-15,araña plana,0.0
+2024-12-22,araña plana,0.0
+2024-12-29,araña plana,0.0
+2025-01-05,araña plana,0.0
+2025-01-12,araña plana,0.0
+2025-01-19,araña plana,0.0
+2025-01-26,araña plana,0.0
+2025-02-02,araña plana,0.0
+2025-02-09,araña plana,0.0
+2025-02-16,araña plana,0.0
+2025-02-23,araña plana,0.0
+2025-03-02,araña plana,0.0
+2025-03-09,araña plana,0.0
+2025-03-16,araña plana,0.0
+2025-03-23,araña plana,0.0
+2025-03-30,araña plana,0.0
+2025-04-06,araña plana,0.0
+2025-04-13,araña plana,0.0
+2025-04-20,araña plana,0.0
+2025-04-27,araña plana,0.0
+2025-05-04,araña plana,0.0
+2025-05-11,araña plana,0.0
+2025-05-18,araña plana,0.0
+2025-05-25,araña plana,0.0
+2025-06-01,araña plana,0.0
+2025-06-08,araña plana,0.0
+2025-06-15,araña plana,0.0
+2025-06-22,araña plana,0.0
+2025-06-29,araña plana,0.0
+2025-07-06,araña plana,0.0
+2025-07-13,araña plana,0.0
+2025-07-20,araña plana,0.0
+2025-07-27,araña plana,0.0
+2025-08-03,araña plana,0.0
+2025-08-10,araña plana,0.0
+2025-08-17,araña plana,0.0
+2025-08-24,araña plana,0.0
+2025-08-31,araña plana,0.0
+2025-09-07,araña plana,0.0
+2025-09-14,araña plana,0.0
+2025-09-21,araña plana,0.0
+2025-09-28,araña plana,0.0
+2025-10-05,araña plana,0.0
+2025-10-12,araña plana,0.0
+2025-10-19,araña plana,0.0
+2025-10-26,araña plana,0.0
+2025-11-02,araña plana,0.0
+2025-11-09,araña plana,0.0
+2025-11-16,araña plana,0.0
+2025-11-23,araña plana,0.0
+2025-11-30,araña plana,0.0
+2025-12-07,araña plana,0.0
+2025-12-14,araña plana,0.0
+2025-12-21,araña plana,0.0
+2025-12-28,araña plana,0.0
+2026-01-04,araña plana,0.0
+2026-01-11,araña plana,0.0
+2026-01-18,araña plana,0.0
+2026-01-25,araña plana,0.0
+2026-02-01,araña plana,0.0
+2026-02-08,araña plana,0.0
+2026-02-15,araña plana,0.0
+2026-02-22,araña plana,0.0
+2026-03-01,araña plana,0.0
+2026-03-08,araña plana,0.0
+2026-03-15,araña plana,0.0
+2026-03-22,araña plana,0.0
+2026-03-29,araña plana,0.0
+2026-04-05,araña plana,0.0
+2026-04-12,araña plana,0.0
+2026-04-19,araña plana,0.0
+2026-04-26,araña plana,0.0
+2026-05-03,araña plana,0.0
+2026-05-10,araña plana,0.0
+2026-05-17,araña plana,0.0
+2026-05-24,araña plana,0.0
+2026-05-31,araña plana,0.0
+2026-06-07,araña plana,0.0
+2026-06-14,araña plana,0.0
+2026-06-21,araña plana,0.0
+2026-06-28,araña plana,0.0
+2026-07-05,araña plana,0.0
+2026-07-12,araña plana,0.0
+2026-07-19,araña plana,0.0
+2026-07-26,araña plana,0.0
+2026-08-02,araña plana,0.0
+2026-08-09,araña plana,0.0
+2026-08-16,araña plana,0.0
+2026-08-23,araña plana,0.0
+2026-08-30,araña plana,0.0
+2026-09-06,araña plana,0.0
